@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-08T21:30:06.496870+09:00",
+  "unchanged_table_snapshots": {
+    "recipes": [
+      1156,
+      "2cbfe53f171edb685fc80febb6680ba3"
+    ],
+    "recipe_steps": [
+      6717,
+      "415b25a66bf8ace62f0d2308e754e0bf"
+    ],
+    "recipe_embeddings": [
+      1156,
+      "863ab2b7e2509006278e1f15b2b49833"
+    ]
+  },
+  "old_ingredient_count": 12943,
+  "archive": "results/history_before_ingredient_rules_20261208_213004"
+}

@@ -1,0 +1,121 @@
+{
+  "checked_at": "2026-12-08T20:19:17.996894+09:00",
+  "recipe_embeddings_columns": [
+    "recipe_id",
+    "embedding_text",
+    "embedding",
+    "embedding_model",
+    "embedding_version",
+    "embedding_status",
+    "embedded_at",
+    "use_yn",
+    "created_at",
+    "updated_at"
+  ],
+  "version_columns_removed": true,
+  "row_version_trigger_count": 0,
+  "row_version_function_removed": true,
+  "source_table_counts": {
+    "recipes": 1156,
+    "recipe_ingredients": 12943,
+    "recipe_steps": 6717
+  },
+  "embedding_states": {
+    "ready": 1152,
+    "failed": 4
+  },
+  "ready_text_not_equal_to_ingredients_raw": 0,
+  "invalid_vector_dimensions_or_metadata": 0,
+  "rls_enabled": true,
+  "examples": [
+    {
+      "source_recipe_id": "28",
+      "title": "새우 두부 계란찜",
+      "ingredients_raw": "새우두부계란찜\n연두부 75g(3/4모), 칵테일새우 20g(5마리), 달걀 30g(1/2개), 생크림 13g(1큰술), 설탕 5g(1작은술), 무염버터 5g(1작은술)\n고명\n시금치 10g(3줄기)",
+      "embedding_text": "새우두부계란찜\n연두부 75g(3/4모), 칵테일새우 20g(5마리), 달걀 30g(1/2개), 생크림 13g(1큰술), 설탕 5g(1작은술), 무염버터 5g(1작은술)\n고명\n시금치 10g(3줄기)",
+      "dimensions": 384
+    },
+    {
+      "source_recipe_id": "33",
+      "title": "사과 새우 북엇국",
+      "ingredients_raw": "북엇국\n북어채 25g(15개), 새우 10g(3마리), 사과 30g(1/5개), 양파 40g(1/4개),\n표고버섯 20g(2장), 물 300ml(1½컵)",
+      "embedding_text": "북엇국\n북어채 25g(15개), 새우 10g(3마리), 사과 30g(1/5개), 양파 40g(1/4개),\n표고버섯 20g(2장), 물 300ml(1½컵)",
+      "dimensions": 384
+    }
+  ],
+  "blocked_source_records": [
+    {
+      "source_recipe_id": "691",
+      "title": "호박잎다슬기된장국",
+      "ingredients_raw": null
+    },
+    {
+      "source_recipe_id": "692",
+      "title": "양배추두부찜과 양파케첩소스",
+      "ingredients_raw": null
+    },
+    {
+      "source_recipe_id": "799",
+      "title": "채소 커리를 곁들인 팬케익",
+      "ingredients_raw": "."
+    },
+    {
+      "source_recipe_id": "831",
+      "title": "곤약 콩조림",
+      "ingredients_raw": null
+    }
+  ],
+  "generation_run": {
+    "finished_at": "2026-12-08T20:18:37.783793+09:00",
+    "target": "recipes",
+    "model": "text-embedding-3-small",
+    "dimensions": 384,
+    "input_version": "recipes_ingredients_raw_v1",
+    "candidates": 1152,
+    "saved": 1152,
+    "stale_results_discarded": 0,
+    "blocked_input_count": 4,
+    "blocked_recipe_ids": [
+      "6521264f-1cd1-5fc0-90bb-d27484af8739",
+      "88f8b834-9df8-5b71-9842-1ee6173d40be",
+      "8b87d125-7bf2-5e5b-832a-6436cd29201e",
+      "f24d5e87-1a66-5dcc-bb60-3a518a1e99d5"
+    ],
+    "failed": 0,
+    "submitted_input_count": 1152,
+    "unique_submitted_count": 1152,
+    "duplicate_submitted_inputs": 0,
+    "errors": []
+  },
+  "repeat_run": {
+    "finished_at": "2026-12-08T20:19:19.246607+09:00",
+    "target": "recipes",
+    "model": "text-embedding-3-small",
+    "dimensions": 384,
+    "input_version": "recipes_ingredients_raw_v1",
+    "candidates": 0,
+    "saved": 0,
+    "stale_results_discarded": 0,
+    "blocked_input_count": 4,
+    "blocked_recipe_ids": [
+      "6521264f-1cd1-5fc0-90bb-d27484af8739",
+      "88f8b834-9df8-5b71-9842-1ee6173d40be",
+      "8b87d125-7bf2-5e5b-832a-6436cd29201e",
+      "f24d5e87-1a66-5dcc-bb60-3a518a1e99d5"
+    ],
+    "failed": 0,
+    "submitted_input_count": 0,
+    "unique_submitted_count": 0,
+    "duplicate_submitted_inputs": 0,
+    "errors": []
+  },
+  "rollback_checks": {
+    "ingredient_row_change_does_not_touch_recipe_vector": true,
+    "changed_raw_is_detected_without_version_columns": true,
+    "outdated_raw_vector_hidden_by_rls": true,
+    "python_syntax_valid": true
+  },
+  "one_input_per_recipe_in_generation_run": true,
+  "repeat_run_did_not_submit_embeddings": true,
+  "all_checks_passed": true
+}

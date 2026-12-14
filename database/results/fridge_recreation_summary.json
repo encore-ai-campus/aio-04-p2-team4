@@ -1,0 +1,23 @@
+{
+  "finished_at": "2026-12-08T22:36:12.394052+09:00",
+  "recreated_tables": [
+    "fridges",
+    "fridge_ingredients"
+  ],
+  "before_counts": {
+    "fridges": 0,
+    "fridge_ingredients": 0,
+    "fridge_members": 0
+  },
+  "recipes_unchanged": true,
+  "recipe_counts": {
+    "recipes": 1156,
+    "recipe_ingredients": 13122,
+    "recipe_steps": 6717,
+    "recipe_embeddings": 1156
+  },
+  "preserved_tables": [
+    "fridge_members"
+  ],
+  "committed": true
+}

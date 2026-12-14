@@ -1,0 +1,483 @@
+.fridge-groups { border-block-end: 1px solid var(--rule); }
+.fridge-group { border-block-start: 1px solid var(--rule); }
+.fridge-group summary {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto 16px;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  font-weight: 700;
+  list-style: none;
+}
+.fridge-group summary::-webkit-details-marker { display: none; }
+.fridge-group summary:focus-visible { outline: 2px solid var(--clay); outline-offset: -2px; }
+.fridge-group summary:hover { background: var(--linen); }
+.fridge-group summary > svg:first-child { width: 20px; height: 20px; color: var(--clay-deep); }
+.fridge-count { color: var(--muted); font-weight: 500; font-size: .875rem; }
+.fridge-chevron { width: 16px; height: 16px; color: var(--muted); }
+.fridge-group[open] .fridge-chevron { transform: rotate(180deg); }
+.fridge-group .panel-row { min-height: 44px; padding-inline: 44px var(--space-3); }
+.fridge-group .panel-row strong { overflow-wrap: anywhere; }
+.fridge-item {
+  --fridge-actions-width: 14rem;
+  position: relative;
+  overflow: hidden;
+}
+.fridge-group .fridge-item-face {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(3.25rem, 14vw, 7rem) clamp(6rem, 18vw, 12rem) 44px;
+  position: relative;
+  z-index: 1;
+  padding: var(--space-1) var(--space-2) var(--space-1) clamp(12px, 5vw, 44px);
+  gap: var(--space-2);
+  background: var(--card);
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  transform: translateX(var(--fridge-drag-offset, var(--fridge-open-offset, 0px)));
+  transition: transform 180ms ease-out;
+}
+.fridge-item.is-open { --fridge-open-offset: calc(-1 * var(--fridge-actions-width)); }
+.fridge-item.is-dragging .fridge-item-face { transition: none; }
+.fridge-item-select { display: none; }
+.fridge-groups.is-selecting .fridge-item-face {
+  grid-template-columns: 44px minmax(0, 1fr) clamp(3.25rem, 14vw, 7rem) 6rem;
+  padding-inline: var(--space-1) var(--space-3);
+  transform: none;
+}
+.fridge-groups.is-selecting .fridge-item-select {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  cursor: pointer;
+}
+.fridge-item-select input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--clay-button);
+  cursor: inherit;
+}
+.fridge-groups.is-selecting .fridge-item-face:has(.fridge-item-select input:checked) { background: var(--clay-wash); }
+.fridge-groups.is-selecting :is(.fridge-item-toggle, .fridge-memo-badge, .fridge-memo) { display: none; }
+.fridge-item-name { min-width: 0; margin-inline-end: auto; }
+.fridge-item-label { display: flex; align-items: center; flex-wrap: wrap; gap: 4px var(--space-2); }
+.fridge-memo-badge {
+  min-height: 28px;
+  border: 1px solid transparent;
+  border-radius: 99px;
+  padding: 2px 9px;
+  background: var(--memo-badge-background, var(--clay-wash));
+  color: var(--memo-badge-text, var(--clay-deep));
+  font-size: .75rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.fridge-memo-badge:nth-of-type(4n + 2) {
+  --memo-badge-background: #e9f3e9;
+  --memo-badge-text: #28543b;
+}
+.fridge-memo-badge:nth-of-type(4n + 3) {
+  --memo-badge-background: #e8effb;
+  --memo-badge-text: #2b4f82;
+}
+.fridge-memo-badge:nth-of-type(4n + 4) {
+  --memo-badge-background: #f7e8ee;
+  --memo-badge-text: #783c57;
+}
+[data-theme="dark"] .fridge-memo-badge:nth-of-type(4n + 2) {
+  --memo-badge-background: #243d30;
+  --memo-badge-text: #acd8bb;
+}
+[data-theme="dark"] .fridge-memo-badge:nth-of-type(4n + 3) {
+  --memo-badge-background: #263750;
+  --memo-badge-text: #b9d2ff;
+}
+[data-theme="dark"] .fridge-memo-badge:nth-of-type(4n + 4) {
+  --memo-badge-background: #472d3b;
+  --memo-badge-text: #edbfd4;
+}
+.fridge-memo-badge:hover, .fridge-memo-badge[aria-expanded="true"] { border-color: currentColor; }
+.fridge-memo { margin-block: 6px 2px; }
+.page-view .fridge-item .fridge-memo-text { margin: 0; text-align: start; white-space: pre-wrap; overflow-wrap: anywhere; }
+.fridge-memo-actions { display: flex; gap: var(--space-2); }
+.fridge-memo-actions button {
+  min-height: 36px;
+  padding: 0 var(--space-1);
+  border: 0;
+  background: transparent;
+  color: var(--clay-deep);
+  font-size: .8125rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fridge-item-label strong { font-size: 1rem; }
+.fridge-item-amount { font-size: .9375rem; font-weight: 650; overflow-wrap: anywhere; }
+.fridge-item-expiry { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: baseline; gap: .25rem .5rem; white-space: nowrap; }
+.fridge-item-countdown { color: var(--clay-deep); font-size: .8125rem; font-weight: 650; }
+.fridge-actions,
+.fridge-empty { --fridge-toolbar-font-size: clamp(.75rem, 2.8vw, .875rem); }
+.page-view .fridge-empty {
+  margin: clamp(2rem, 8vw, 4.5rem) auto;
+  font-size: calc(var(--fridge-toolbar-font-size) * 1.1);
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.fridge-item-toggle {
+  flex: 0 0 44px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+.fridge-item-actions {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: var(--fridge-actions-width);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--space-1);
+}
+.fridge-item-actions button {
+  min-height: 44px;
+  padding-inline: var(--space-1);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: var(--clay-wash);
+  color: var(--clay-deep);
+  font-size: .875rem;
+  font-weight: 650;
+}
+.fridge-item-actions [data-fridge-action="delete"] { background: #a92835; color: #fff; }
+.fridge-item button:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
+.fridge-dialog textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: var(--space-2);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+.fridge-dialog [hidden] { display: none; }
+.fridge-dialog[open] {
+  animation: fridge-delete-enter 280ms cubic-bezier(.22, 1, .36, 1) both;
+}
+.fridge-dialog form { margin-top: 0; }
+.fridge-dialog h2 { margin: 0 0 var(--space-2); text-wrap: balance; }
+.fridge-batch-dialog h2,
+.fridge-dialog:has(.fridge-delete-quantity:not([hidden])) h2 {
+  font-size: 1.1875rem;
+  letter-spacing: -.03em;
+  text-align: center;
+}
+.fridge-batch-dialog .panel-form { margin-block-start: 0; }
+.fridge-batch-dialog h2 { word-break: keep-all; }
+.fridge-dialog .status:empty { min-height: 0; margin: 0; }
+.fridge-batch-dialog .status:empty { position: absolute; }
+.fridge-dialog::backdrop {
+  background: rgb(0 0 0 / 70%);
+  backdrop-filter: blur(5px);
+}
+@keyframes fridge-delete-enter {
+  from { transform: translateY(100dvh); }
+  to { transform: translateY(0); }
+}
+.fridge-edit-fields,
+.fridge-delete-quantity,
+.fridge-delete-modes {
+  display: grid;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.fridge-delete-quantity { gap: var(--space-4); }
+.fridge-delete-stock {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0 0 var(--space-2);
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.fridge-delete-stock strong,
+.fridge-delete-current { color: var(--muted); font-size: .875rem; }
+.fridge-delete-stock .detail { color: var(--ink); font-size: 1.375rem; font-weight: 700; }
+.fridge-delete-modes legend {
+  padding: 0;
+  margin: 0 0 var(--space-1);
+  font-size: .9rem;
+  text-align: start;
+}
+.fridge-delete-quantity .fridge-delete-modes label,
+.fridge-delete-quantity .fridge-delete-all {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.fridge-delete-quantity .fridge-delete-modes label {
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+}
+.fridge-delete-modes label:has(:checked):not(:has(:disabled)) {
+  border-color: var(--clay-deep);
+  background: var(--clay-wash);
+}
+.fridge-delete-modes label:has(:disabled) { color: var(--muted); }
+.fridge-delete-quantity .fridge-delete-slider {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: baseline;
+}
+.fridge-delete-slider output { font-weight: 750; font-variant-numeric: tabular-nums; }
+.fridge-delete-slider input { grid-column: 1 / -1; }
+.fridge-delete-quantity input[name="quantity_direct"] { text-align: center; }
+.fridge-delete-quantity input[type="range"] {
+  appearance: none;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.fridge-delete-quantity input[type="range"]:disabled { opacity: .45; cursor: default; }
+.fridge-delete-quantity input[type="range"]::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 99px;
+  background: linear-gradient(to right, var(--clay) var(--quantity-progress, 0%), var(--rule-strong) var(--quantity-progress, 0%));
+}
+.fridge-delete-quantity input[type="range"]::-moz-range-track {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--rule-strong);
+}
+.fridge-delete-quantity input[type="range"]::-moz-range-progress {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--clay);
+}
+.fridge-delete-quantity input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  margin-top: -10px;
+  border: 2px solid var(--card);
+  border-radius: 50%;
+  background: var(--clay);
+  box-shadow: 0 2px 6px var(--floating-shadow);
+}
+.fridge-delete-quantity input[type="range"]::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--card);
+  border-radius: 50%;
+  background: var(--clay);
+  box-shadow: 0 2px 6px var(--floating-shadow);
+}
+.fridge-delete-quantity .fridge-delete-all {
+  justify-content: center;
+  min-height: 44px;
+  font-size: 1.0625rem;
+}
+.fridge-delete-quantity :is(input, label):focus-visible,
+.fridge-delete-quantity label:has(input:focus-visible) {
+  outline: 2px solid var(--clay-deep);
+  outline-offset: 3px;
+}
+.fridge-delete-modes input[type="radio"],
+.fridge-delete-all input[type="checkbox"] {
+  flex: none;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--clay-deep);
+}
+.fridge-delete-modes input[type="radio"] {
+  width: .875rem;
+  height: .875rem;
+}
+.fridge-delete-all input[type="checkbox"] {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.fridge-delete-modes,
+.fridge-dialog-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+.fridge-dialog-cancel, .fridge-toolbar-button {
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  font-weight: 700;
+}
+.fridge-dialog-cancel { min-height: 46px; }
+.fridge-dialog-cancel:hover, .fridge-toolbar-button:hover { background: var(--linen); }
+@media (prefers-reduced-motion: reduce) {
+  .fridge-group .fridge-item-face { transition: none; }
+  .fridge-dialog[open] { animation: none; }
+}
+
+.fridge-actions,
+.fridge-inventory-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.fridge-actions {
+  flex-wrap: wrap;
+  margin-block-end: var(--space-4);
+}
+.fridge-actions :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 5px clamp(5px, 1.3vw, 12px);
+  font-size: var(--fridge-toolbar-font-size);
+  white-space: nowrap;
+}
+.fridge-actions a { text-decoration: none; }
+.fridge-actions svg { width: 16px; height: 16px; flex: none; }
+.fridge-inventory-actions { margin-inline-start: auto; }
+.fridge-select-toggle[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--clay-button) 70%, black);
+  color: color-mix(in srgb, var(--on-clay) 88%, var(--clay-button));
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+.fridge-delete-selected {
+  display: block;
+  inline-size: min(100%, 16rem);
+  margin-block-start: var(--space-4);
+  margin-inline: auto;
+}
+@media (max-width: 400px) {
+  .fridge-actions,
+  .fridge-inventory-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fridge-inventory-actions {
+    grid-column: 1 / -1;
+    margin-inline-start: 0;
+  }
+}
+.fridge-registration-rows { display: grid; gap: var(--space-3); }
+.fridge-registration-row {
+  display: grid;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  margin: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+.fridge-registration-row legend { padding-inline: var(--space-1); font-weight: 700; }
+.fridge-registration-amount { display: grid; align-content: start; gap: 6px; }
+.fridge-amount-control { position: relative; }
+.fridge-registration-row .panel-form-grid :is(input, select) { min-height: 50px; }
+.fridge-amount-control input {
+  appearance: textfield;
+  padding-inline-end: 32px;
+}
+.fridge-amount-control input::-webkit-inner-spin-button,
+.fridge-amount-control input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.fridge-amount-arrows {
+  position: absolute;
+  inset-block: 1px;
+  inset-inline-end: 1px;
+  display: grid;
+}
+.fridge-amount-arrows button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  border-inline-start: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+}
+.fridge-amount-arrows button:hover { background: var(--linen); }
+.fridge-amount-arrows button:focus-visible { outline-offset: -2px; }
+.fridge-amount-arrows svg { width: 16px; height: 16px; }
+.fridge-storage-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-1);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.fridge-storage-options legend {
+  margin-bottom: var(--space-1);
+  padding: 0;
+  font-size: .9rem;
+  font-weight: 400;
+}
+.fridge-storage-options label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: var(--space-1);
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+  font-size: .8125rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.fridge-storage-options input[type="radio"] {
+  flex: none;
+  inline-size: .875rem;
+  block-size: .875rem;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--clay-deep);
+}
+.fridge-storage-options label:has(:checked) {
+  border-color: var(--clay-deep);
+  background: var(--clay-wash);
+}
+.fridge-storage-options label:has(:focus-visible) {
+  outline: 2px solid var(--clay-deep);
+  outline-offset: 2px;
+}
+.fridge-registration-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-height: 44px;
+}
+.fridge-registration-add svg { width: 16px; height: 16px; }
+.fridge-registration-remove {
+  justify-self: end;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--clay-deep);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

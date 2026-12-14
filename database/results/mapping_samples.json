@@ -1,0 +1,485 @@
+[
+  {
+    "source_recipe_id": "28",
+    "title": "새우 두부 계란찜",
+    "energy_source": "220",
+    "energy_saved": "220.000",
+    "small_image_source": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00028_2.png",
+    "small_image_saved": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00028_2.png",
+    "ingredients": [
+      {
+        "ingredient_name": "달걀",
+        "raw_ingredient": "달걀 30g(1/2개)",
+        "quantity_ver1": "30.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.500",
+        "unit_code_ver2": "개",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "무염버터",
+        "raw_ingredient": "무염버터 5g(1작은술)",
+        "quantity_ver1": "5.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "1.000",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "생크림",
+        "raw_ingredient": "생크림 13g(1큰술)",
+        "quantity_ver1": "13.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "1.000",
+        "unit_code_ver2": "큰술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "설탕",
+        "raw_ingredient": "설탕 5g(1작은술)",
+        "quantity_ver1": "5.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "1.000",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "시금치",
+        "raw_ingredient": "시금치 10g(3줄기)",
+        "quantity_ver1": "10.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "3.000",
+        "unit_code_ver2": "줄기",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "연두부",
+        "raw_ingredient": "연두부 75g(3/4모)",
+        "quantity_ver1": "75.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.750",
+        "unit_code_ver2": "모",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "칵테일새우",
+        "raw_ingredient": "칵테일새우 20g(5마리)",
+        "quantity_ver1": "20.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "5.000",
+        "unit_code_ver2": "마리",
+        "use_yn": true
+      }
+    ],
+    "source_step_numbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "source_recipe_id": "29",
+    "title": "부추 콩가루 찜",
+    "energy_source": "215",
+    "energy_saved": "215.000",
+    "small_image_source": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00029_2.png",
+    "small_image_saved": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00029_2.png",
+    "ingredients": [
+      {
+        "ingredient_name": "저염간장",
+        "raw_ingredient": "·양념장 : 저염간장 3g(2/3작은술)",
+        "quantity_ver1": "3.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.667",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "조선부추",
+        "raw_ingredient": "[1인분]조선부추 50g",
+        "quantity_ver1": "50.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "고춧가루",
+        "raw_ingredient": "고춧가루 2g(1/3작은술)",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.333",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "날콩가루",
+        "raw_ingredient": "날콩가루 7g(1⅓작은술)",
+        "quantity_ver1": "7.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "1.333",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "대파",
+        "raw_ingredient": "다진 대파 5g(1작은술)",
+        "quantity_ver1": "5.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "1.000",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "마늘",
+        "raw_ingredient": "다진 마늘 2g(1/2쪽)",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.500",
+        "unit_code_ver2": "쪽",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "요리당",
+        "raw_ingredient": "요리당 2g(1/3작은술)",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.333",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "참기름",
+        "raw_ingredient": "참기름 2g(1/3작은술)",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.333",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "참깨",
+        "raw_ingredient": "참깨 약간",
+        "quantity_ver1": null,
+        "unit_code_ver1": null,
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      }
+    ],
+    "source_step_numbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "source_recipe_id": "31",
+    "title": "방울토마토 소박이",
+    "energy_source": "45",
+    "energy_saved": "45.000",
+    "small_image_source": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00031_2.png",
+    "small_image_saved": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00031_2.png",
+    "ingredients": [
+      {
+        "ingredient_name": "고춧가루",
+        "raw_ingredient": "고춧가루 4g(1작은술)",
+        "quantity_ver1": "4.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "1.000",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "마늘",
+        "raw_ingredient": "다진 마늘 2.5g(1/2쪽)",
+        "quantity_ver1": "2.500",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.500",
+        "unit_code_ver2": "쪽",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "매실액",
+        "raw_ingredient": "매실액 2g(1/3작은술)",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.333",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "멸치액젓",
+        "raw_ingredient": "멸치액젓 3g(2/3작은술)",
+        "quantity_ver1": "3.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.667",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "물",
+        "raw_ingredient": "물 2ml(1/3작은술)",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "ml",
+        "quantity_ver2": "0.333",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "방울토마토",
+        "raw_ingredient": "방울토마토 150g(5개)",
+        "quantity_ver1": "150.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "5.000",
+        "unit_code_ver2": "개",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "부추",
+        "raw_ingredient": "부추 10g(5줄기)",
+        "quantity_ver1": "10.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "5.000",
+        "unit_code_ver2": "줄기",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "설탕",
+        "raw_ingredient": "설탕 2g(1/3작은술)",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.333",
+        "unit_code_ver2": "작은술",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "양파",
+        "raw_ingredient": "양파 10g(3×1cm)",
+        "quantity_ver1": "10.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "통깨",
+        "raw_ingredient": "통깨 약간",
+        "quantity_ver1": null,
+        "unit_code_ver1": null,
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      }
+    ],
+    "source_step_numbers": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "source_recipe_id": "33",
+    "title": "사과 새우 북엇국",
+    "energy_source": "65",
+    "energy_saved": "65.000",
+    "small_image_source": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00033_2.png",
+    "small_image_saved": "http://www.foodsafetykorea.go.kr/uploadimg/cook/10_00033_2.png",
+    "ingredients": [
+      {
+        "ingredient_name": "물",
+        "raw_ingredient": "물 300ml(1½컵)",
+        "quantity_ver1": "300.000",
+        "unit_code_ver1": "ml",
+        "quantity_ver2": "1.500",
+        "unit_code_ver2": "컵",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "북어채",
+        "raw_ingredient": "북어채 25g(15개)",
+        "quantity_ver1": "25.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "15.000",
+        "unit_code_ver2": "개",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "북엇국",
+        "raw_ingredient": "북엇국",
+        "quantity_ver1": null,
+        "unit_code_ver1": null,
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "사과",
+        "raw_ingredient": "사과 30g(1/5개)",
+        "quantity_ver1": "30.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.200",
+        "unit_code_ver2": "개",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "새우",
+        "raw_ingredient": "새우 10g(3마리)",
+        "quantity_ver1": "10.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "3.000",
+        "unit_code_ver2": "마리",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "양파",
+        "raw_ingredient": "양파 40g(1/4개)",
+        "quantity_ver1": "40.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "0.250",
+        "unit_code_ver2": "개",
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "표고버섯",
+        "raw_ingredient": "표고버섯 20g(2장)",
+        "quantity_ver1": "20.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": "2.000",
+        "unit_code_ver2": "장",
+        "use_yn": true
+      }
+    ],
+    "source_step_numbers": [
+      2,
+      3,
+      5
+    ]
+  },
+  {
+    "source_recipe_id": "3689",
+    "title": "초코타르트",
+    "energy_source": "154.5",
+    "energy_saved": "154.500",
+    "small_image_source": "http://www.foodsafetykorea.go.kr/uploadimg/20251023/20251023104957_1761184197030.jpg",
+    "small_image_saved": "http://www.foodsafetykorea.go.kr/uploadimg/20251023/20251023104957_1761184197030.jpg",
+    "ingredients": [
+      {
+        "ingredient_name": "귀리",
+        "raw_ingredient": "귀리 30g",
+        "quantity_ver1": "30.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "그릭요거트",
+        "raw_ingredient": "그릭요거트 토핑 > 그릭요거트 42g",
+        "quantity_ver1": "42.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "땅콩버터",
+        "raw_ingredient": "땅콩버터 12g",
+        "quantity_ver1": "12.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "무가당 코코아가루",
+        "raw_ingredient": "무가당 코코아가루① 12g",
+        "quantity_ver1": "12.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "소금",
+        "raw_ingredient": "소금 1g",
+        "quantity_ver1": "1.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "아몬드우유",
+        "raw_ingredient": "아몬드우유 60ml",
+        "quantity_ver1": "60.000",
+        "unit_code_ver1": "ml",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "알룰로스",
+        "raw_ingredient": "알룰로스① 20g",
+        "quantity_ver1": "20.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "알룰로스",
+        "raw_ingredient": "알룰로스② 55g",
+        "quantity_ver1": "55.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "알룰로스",
+        "raw_ingredient": "알룰로스③ 2g",
+        "quantity_ver1": "2.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "아몬드가루",
+        "raw_ingredient": "주재료 > 아몬드가루 90g",
+        "quantity_ver1": "90.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "무가당 코코아가루",
+        "raw_ingredient": "초코필링 > 무가당 코코아가루② 12g",
+        "quantity_ver1": "12.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      },
+      {
+        "ingredient_name": "코코넛오일",
+        "raw_ingredient": "코코넛오일 20g",
+        "quantity_ver1": "20.000",
+        "unit_code_ver1": "g",
+        "quantity_ver2": null,
+        "unit_code_ver2": null,
+        "use_yn": true
+      }
+    ],
+    "source_step_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+]

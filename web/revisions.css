@@ -1,0 +1,54 @@
+/* Changes stay within the original Aimeal palette, width and components. */
+.revision-page { line-height: 1.65; overflow-wrap: anywhere; }
+.revision-section { margin-block: 28px; padding-block-start: 20px; border-top: 1px solid var(--rule); }
+.revision-section h2, .revision-heading h2 { font-size: 1.2rem; letter-spacing: -.02em; margin: 0 0 12px; }
+.revision-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.revision-heading h2 { margin: 0; }
+.revision-note { margin-block: 12px 20px; }
+.revision-page .panel-row strong { min-width: 0; }
+.revision-page .panel-row .detail { overflow-wrap: anywhere; max-width: 65%; }
+.revision-page .panel-row { align-items: baseline; }
+.consumption-highlight { margin-block: 16px 4px; }
+.consumption-highlight strong { color: var(--clay-deep); }
+.consumption-list { list-style: none; padding: 0; margin: 20px 0 0; }
+.consumption-list li { margin-block: 16px; }
+.consumption-list li > div:first-child { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; }
+.consumption-meter { margin-block-start: 8px; height: 6px; background: var(--linen); border-radius: 3px; overflow: hidden; }
+.consumption-meter span { display: block; height: 100%; background: var(--clay); }
+.recommendation-list { margin-block: 20px; }
+.recommendation-row { width: 100%; display: flex; justify-content: space-between; align-items: start; gap: 16px; padding: 20px 0; border: 0; border-top: 1px solid var(--rule); color: var(--ink); background: transparent; text-align: left; }
+.recommendation-row > span:first-child { min-width: 0; }
+.recommendation-row:hover { background: var(--linen); }
+.recommendation-row strong { display: block; font-size: 1.075rem; margin-bottom: 6px; }
+.recommendation-row .detail, .recipe-availability { display: block; }
+.recipe-availability { margin-top: 8px; color: var(--clay-deep); font-size: .875rem; }
+.recommendation-time { flex: 0 0 auto; color: var(--muted); font-size: .875rem; }
+.activity-day { margin-block: 28px; }
+.activity-date { color: var(--muted); font-size: 1rem; font-weight: 500; margin-bottom: 16px; }
+.activity-timeline { list-style: none; padding: 0; margin: 0; }
+.activity-item { position: relative; display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 14px; padding-bottom: 24px; }
+.activity-item:not(:last-child)::after { content: ''; position: absolute; left: 11px; top: 30px; bottom: 6px; width: 2px; background: var(--rule); }
+.activity-symbol { color: var(--muted); padding-top: 2px; }
+.activity-register .activity-symbol { color: var(--clay-deep); }
+.activity-symbol svg { display: block; width: 24px; height: 24px; }
+.activity-item h3 { font-size: 1.08rem; letter-spacing: -.015em; margin: 0 0 2px; }
+.activity-item p { font-size: .9375rem; }
+.activity-item .activity-meta { margin-top: 14px; color: var(--muted); font-size: .875rem; }
+.member-actions { display: flex; align-items: center; justify-content: end; gap: 8px; flex-wrap: wrap; }
+.sharing-member > div:first-child { min-width: 0; overflow-wrap: anywhere; }
+.member-profile-name { font-size: 1.4rem; font-weight: 700; }
+.profile-measurements { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.camera-notice { margin-block: 32px; text-align: center; color: var(--muted); }
+@media(max-width:560px) {
+  .revision-page input, .revision-page select, .sharing-dialog input, .sharing-dialog select { font-size: 16px; }
+  .revision-page .primary, .sharing-dialog .primary { min-height: 46px; }
+  .sharing-member { align-items: start; flex-direction: column; gap: 8px; }
+  .member-actions { justify-content: start; }
+  .activity-item { gap: 12px; }
+  .activity-item h3 { font-size: 1rem; }
+  .profile-measurements label:first-child { grid-column: auto !important; }
+  .sharing-dialog .sharing-actions { gap: 8px; }
+  .sharing-dialog .sharing-actions button { flex: 1; }
+  .revision-page .panel-row { gap: 12px; }
+}
+@media(max-width:560px){html[data-authenticated] .site-header:not(.aimeal-header) .login{padding-inline:12px}}

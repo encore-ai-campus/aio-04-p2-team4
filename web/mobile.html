@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>에이밀 모바일 미리보기</title>
+  <link rel="icon" href="./assets/aimeal_logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./shared/mobile-preview.css?v=1">
+  <script src="./shared/mobile-preview.js?v=1" defer></script>
+</head>
+<body>
+  <header class="preview-toolbar">
+    <div><h1>에이밀 모바일 미리보기</h1><p>390 × 844 화면에서 실제 서비스를 이용해 보세요.</p></div>
+    <nav aria-label="미리보기 제어">
+      <button type="button" id="preview-home">홈으로</button>
+      <button type="button" id="preview-reload">새로고침</button>
+      <a href="/aimeal/" target="_blank" rel="noopener">일반 화면 열기</a>
+    </nav>
+  </header>
+  <main>
+    <div id="phone-space">
+      <div id="phone">
+        <iframe id="mobile-app" src="/aimeal/" title="에이밀 모바일 서비스" allow="camera; microphone" referrerpolicy="same-origin"></iframe>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

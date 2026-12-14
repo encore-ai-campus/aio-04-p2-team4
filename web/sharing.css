@@ -1,0 +1,26 @@
+/* Sharing uses the first demo's typography, spacing and light/dark palette. */
+.sharing-page { font-size: 1rem; line-height: 1.65; overflow-wrap: anywhere; }
+.sharing-section { margin-block: var(--space-8); padding-block-start: var(--space-6); border-top: 1px solid var(--rule); }
+.sharing-section h2, .sharing-dialog h2 { margin: 0 0 var(--space-4); font-size: 1.25rem; letter-spacing: -.02em; }
+.sharing-section h3 { margin-block: var(--space-4) var(--space-2); font-size: 1rem; }
+.sharing-heading, .sharing-member { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.sharing-heading { flex-wrap: wrap; }
+.sharing-heading h2 { margin: 0; }
+.sharing-member { min-height: 80px; padding-block: var(--space-3); border-bottom: 1px solid var(--rule); }
+.sharing-member p { margin-block: var(--space-1) 0; }
+.sharing-tag { flex: 0 0 auto; padding: var(--space-1) var(--space-2); border-radius: 6px; background: var(--clay-wash); color: var(--clay-deep); font-size: .875rem; }
+.sharing-actions { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); margin-block-start: var(--space-5); }
+.sharing-note { padding: var(--space-4); border-radius: 8px; background: var(--linen); }
+.sharing-preview { margin-block: var(--space-5); }
+.sharing-page .panel-row strong, .sharing-dialog .panel-row strong { overflow-wrap: anywhere; }
+.sharing-page .panel-row > span, .sharing-dialog .panel-row > span { flex-shrink: 0; }
+.sharing-selection { padding: 0; margin-block: var(--space-5); border: 0; }
+.sharing-check, .panel-form label.sharing-check { display: flex; align-items: center; gap: var(--space-3); min-height: 48px; padding-block: var(--space-2); font-size: 1rem; }
+.sharing-check input, .panel-form .sharing-check input { flex: 0 0 20px; width: 20px; height: 20px; min-height: 20px; margin: 0; padding: 0; accent-color: var(--clay-button); }
+.sharing-dialog { width: min(540px, calc(100% - 32px)); max-height: calc(100dvh - 48px); overflow: auto; padding: clamp(20px, 4vw, 32px); border: 1px solid var(--rule); border-radius: 16px; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--font); overflow-wrap: anywhere; }
+.sharing-dialog::backdrop { background: rgb(0 0 0 / 45%); }
+.sharing-dialog .status:empty { display: none; }
+.sharing-dialog .status { color: var(--clay-deep); }
+@media (max-width: 380px) {
+  .sharing-member { align-items: start; flex-direction: column; gap: var(--space-2); }
+}

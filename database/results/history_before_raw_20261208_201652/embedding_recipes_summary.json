@@ -1,0 +1,16 @@
+{
+  "finished_at": "2026-12-08T15:49:23.816254+09:00",
+  "target": "recipes",
+  "model": "text-embedding-3-small",
+  "dimensions": 384,
+  "input_version": "ingredient_names_sorted_v1",
+  "requested_candidates": 1150,
+  "saved": 1150,
+  "stale_results_discarded": 0,
+  "empty_inputs": 4,
+  "failed": 0,
+  "errors": [],
+  "ready_vectors_verified_in_database": 1152,
+  "successful_sample_vectors_before_this_run": 2,
+  "source_blocked_vectors_verified_in_database": 4
+}

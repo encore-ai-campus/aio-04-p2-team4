@@ -1,0 +1,15 @@
+{
+  "counts_before": {
+    "recipes": 1156,
+    "recipe_ingredients": 12943,
+    "recipe_steps": 6717
+  },
+  "counts_after": {
+    "recipes": 1156,
+    "recipe_ingredients": 12943,
+    "recipe_steps": 6717
+  },
+  "no_duplicate_rows": true,
+  "embedding_versions_and_states_unchanged": true,
+  "python_syntax_valid": true
+}

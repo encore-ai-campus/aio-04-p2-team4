@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>식비 가계부 · 에이밀</title>
+  <script src="/aimeal/shared/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/api/budget/page/budget.css?v=budget-layout-11">
+  <link rel="stylesheet" href="/aimeal/shared/app-shell.css?v=9">
+  <link rel="stylesheet" href="/aimeal/shared/notifications.css?v=2">
+  <script src="/aimeal/shared/menu.js?v=4" defer></script>
+  <script src="/aimeal/shared/app-shell.js?v=10" defer></script>
+  <script src="/aimeal/shared/notifications.js?v=1" defer></script>
+  <script src="/aimeal/shared/standalone-notifications.js?v=5" defer></script>
+</head>
+<body>
+<header class="aimeal-header" data-app-header="budget"></header>
+
+<main class="page app-view">
+  <h1 class="aimeal-page-title">
+    <svg class="title-icon" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h18a3 3 0 0 1 3 3v1H7a1 1 0 0 0 0 2h20a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Zm17.5 12.3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4Z"/></svg>
+    식비 가계부
+  </h1>
+
+  <div class="content">
+    <div class="budget-toolbar">
+      <button type="button" class="budget-tool" id="open-budget"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.2 4.2 19.8 8.8 9 19.6l-5 1 1-5L15.2 4.2Zm2.1-1.4a1.5 1.5 0 0 1 2.1 0l1.8 1.8a1.5 1.5 0 0 1 0 2.1l-.8.8-3.9-3.9.8-.8Z"/></svg>예산 수정</button>
+      <button type="button" class="budget-tool primary-tool" id="open-expense"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7Z"/></svg>지출 직접 기록</button>
+    </div>
+
+    <section id="summary" aria-label="이 달 요약">
+      <p class="label sr-only" id="left-label">남은 식비</p>
+      <div class="left-row"><p class="left-amount num" id="s-remaining">-</p><p class="guide" id="guide"></p></div>
+      <div class="bar" role="img" id="usage-bar" aria-label=""><span id="usage-fill"></span><b id="today-mark" hidden></b></div>
+      <div class="under num"><span>쓴 돈 <b id="s-spent">-</b> <span id="s-rate"></span></span><span>월 예산 <b id="s-budget">-</b> <span id="s-default" hidden>(기본)</span></span></div>
+    </section>
+
+    <section class="section" id="report" aria-labelledby="report-title">
+      <h2 class="section-title sr-only" id="report-title">소비 리포트</h2>
+      <div class="report-head">
+        <span aria-hidden="true"></span>
+        <div class="month-nav report-month">
+          <button type="button" class="icon-btn" id="prev-month" aria-label="이전 달">‹</button>
+          <span id="month-label"></span>
+          <button type="button" class="icon-btn" id="next-month" aria-label="다음 달">›</button>
+        </div>
+        <div class="report-period"><button type="button" class="period-toggle budget-tool" id="period-toggle" aria-label="조회 기간: 월. 누르면 일로 바꿔요"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><span id="period-toggle-text">월</span><svg class="cycle" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8a6 6 0 0 0-10.4 1.5M7 16a6 6 0 0 0 10.4-1.5M17 4v4h-4M7 20v-4h4"/></svg></button><div class="period-tabs" hidden role="group" aria-label="조회 기간"><button type="button" data-period="day" aria-pressed="false">일</button><button type="button" data-period="week" aria-pressed="false">주</button><button type="button" data-period="month" aria-pressed="true">월</button></div></div>
+      </div>
+      <!-- 월은 화면 위 월 이동을 같이 씀 -->
+      <div class="report-nav" id="report-nav" hidden><button type="button" class="icon-btn" id="report-prev" aria-label="이전 기간">‹</button><span id="report-range"></span><button type="button" class="icon-btn" id="report-next" aria-label="다음 기간">›</button></div>
+      <p class="report-sum num"><b id="report-spent"></b><span id="report-compare">불러오는 중</span></p>
+      <div id="report-graphs"></div>
+    </section>
+
+    <section class="section" aria-labelledby="list-title">
+      <div class="section-head"><h2 class="section-title" id="list-title">거래 내역</h2><span class="label" id="expense-count"></span></div>
+      <div id="expense-list"></div>
+      <p class="fine" id="unpriced" hidden></p>
+    </section>
+  </div>
+</main>
+
+<!-- 하단 입력 바 → 가계부 도우미 -->
+<div class="composer">
+  <button type="button" class="mic" id="composer-mic" aria-label="음성으로 말하기"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button>
+  <button type="button" class="composer-open" id="open-agent" aria-haspopup="dialog">말하거나 입력하기</button>
+  <a class="composer-link" href="/api/receipt/page">영수증 올리기</a>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<section class="sheet" id="agent-sheet" role="dialog" aria-modal="true" aria-labelledby="agent-title" hidden>
+  <header class="sheet-head"><h2 id="agent-title">가계부 도우미</h2><button type="button" class="pill-btn" data-close>내리기 ⌄</button></header>
+  <div class="agent-log" id="agent-log" role="log" aria-live="polite"><p class="agent-bubble">식비를 물어보거나 지출을 말해 주세요. 기록은 확인한 뒤에만 저장해요.</p></div>
+  <div class="agent-examples"><button type="button" data-agent-example="이번 달 식비 얼마나 남았어?">이번 달 식비</button><button type="button" data-agent-example="지난달과 비교해 줘">지난달 비교</button></div>
+  <form class="agent-input" id="agent-form">
+    <button type="button" class="mic" id="agent-mic" aria-label="음성으로 입력"><svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button>
+    <input id="agent-text" maxlength="300" autocomplete="off" placeholder="예) 어제 동네마트에서 12,000원 썼어" aria-label="가계부에 말하거나 입력하기">
+    <button type="submit" class="primary">보내기</button>
+  </form>
+</section>
+
+<section class="sheet" id="budget-sheet" role="dialog" aria-modal="true" aria-labelledby="budget-title" hidden>
+  <header class="sheet-head"><h2 id="budget-title">월 예산 수정</h2><button type="button" class="pill-btn" data-close>닫기 ✕</button></header>
+  <form class="sheet-body" id="budget-form">
+    <label>이 달 식비 예산 (원)<input name="amount" type="number" min="0" max="100000000" step="1" inputmode="numeric" required></label>
+    <p class="form-msg" id="budget-msg" role="status"></p>
+    <button class="primary" type="submit">저장</button>
+  </form>
+</section>
+
+<section class="sheet" id="expense-sheet" role="dialog" aria-modal="true" aria-labelledby="expense-title" hidden>
+  <header class="sheet-head"><h2 id="expense-title">지출 직접 기록</h2><button type="button" class="pill-btn" data-close>닫기 ✕</button></header>
+  <form class="sheet-body form-grid" id="expense-form">
+    <label class="span-2">내용<input name="item_name" maxlength="50" required placeholder="예) 동네 시장 장보기"></label>
+    <label>금액 (원)<input name="amount" type="number" min="0" max="100000000" step="1" inputmode="numeric" required></label>
+    <label>날짜<input name="spent_on" type="date" required></label>
+    <label class="span-2" id="expense-payer" hidden>낸 사람<select name="paid_by"></select></label>
+    <label class="span-2">메모 (선택)<input name="memo" maxlength="100"></label>
+    <p class="form-msg span-2" id="expense-msg" role="status"></p>
+    <button class="primary span-2" type="submit">기록</button>
+  </form>
+</section>
+
+<section class="sheet" id="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+  <header class="sheet-head"><div><h2 id="detail-title"></h2><p class="sheet-sub" id="detail-sub"></p></div><button type="button" class="pill-btn" data-close>닫기 ✕</button></header>
+  <div class="sheet-body" id="detail-body"></div>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/api/budget/page/budget.js?v=unified-chat-20261213-1"></script>
+<script src="/aimeal/shared/unified-chat-host.js?v=activity-chat-1"></script>
+</body>
+</html>

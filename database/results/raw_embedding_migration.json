@@ -1,0 +1,30 @@
+{
+  "applied_at": "2026-12-08T20:16:54.936106+09:00",
+  "recreated_table": "public.recipe_embeddings",
+  "counts_before": {
+    "recipes": 1156,
+    "recipe_ingredients": 12943,
+    "recipe_steps": 6717,
+    "recipe_embeddings": 1156
+  },
+  "counts_after": {
+    "recipes": 1156,
+    "recipe_ingredients": 12943,
+    "recipe_steps": 6717,
+    "recipe_embeddings": 1156
+  },
+  "new_columns": [
+    "recipe_id",
+    "embedding_text",
+    "embedding",
+    "embedding_model",
+    "embedding_version",
+    "embedding_status",
+    "embedded_at",
+    "use_yn",
+    "created_at",
+    "updated_at"
+  ],
+  "preserved_source_tables": true,
+  "old_results_archive": "history_before_raw_20261208_201652"
+}

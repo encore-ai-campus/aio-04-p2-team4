@@ -1,0 +1,150 @@
+{
+  "checked_at": "2026-12-08T22:37:32.101937+09:00",
+  "passed": 33,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "빈 냉장고 empty",
+      "passed": true
+    },
+    {
+      "check": "최초 구매 잔액 및 클라이언트 잔액 무시",
+      "passed": true
+    },
+    {
+      "check": "첫 재료 추가 pending",
+      "passed": true
+    },
+    {
+      "check": "소비 음수 잔액 계산",
+      "passed": true
+    },
+    {
+      "check": "부분 소비 벡터 유지",
+      "passed": true
+    },
+    {
+      "check": "메모 날짜 수정 잔액 유지",
+      "passed": true
+    },
+    {
+      "check": "메모 소비기한 수정 벡터 유지",
+      "passed": true
+    },
+    {
+      "check": "두번째 묶음 구매",
+      "passed": true
+    },
+    {
+      "check": "같은 재료 추가 구매 벡터 유지",
+      "passed": true
+    },
+    {
+      "check": "다른 묶음 남아 있으면 벡터 유지",
+      "passed": true
+    },
+    {
+      "check": "현재 묶음 잔액 합계",
+      "passed": true
+    },
+    {
+      "check": "마지막 재료 소진 empty",
+      "passed": true
+    },
+    {
+      "check": "전체 이력의 true가 재고로 살아나지 않음",
+      "passed": true
+    },
+    {
+      "check": "empty 벡터 초기화",
+      "passed": true
+    },
+    {
+      "check": "잔액 음수 거부",
+      "passed": true
+    },
+    {
+      "check": "묶음 단위 변경 거부",
+      "passed": true
+    },
+    {
+      "check": "메모 501자 거부",
+      "passed": true
+    },
+    {
+      "check": "메모 500자 허용",
+      "passed": true
+    },
+    {
+      "check": "빈 이름 거부",
+      "passed": true
+    },
+    {
+      "check": "수량 있는데 단위 없음 거부",
+      "passed": true
+    },
+    {
+      "check": "과거 행 UPDATE 거부",
+      "passed": true
+    },
+    {
+      "check": "과거 행 DELETE 거부",
+      "passed": true
+    },
+    {
+      "check": "수량 미상 허용",
+      "passed": true
+    },
+    {
+      "check": "미상 수량 보유 종료",
+      "passed": true
+    },
+    {
+      "check": "다중행 입력 재료 집합 변화 한번",
+      "passed": true
+    },
+    {
+      "check": "다중행 입력 최신 재고",
+      "passed": true
+    },
+    {
+      "check": "ready 필수 메타 누락 거부",
+      "passed": true
+    },
+    {
+      "check": "RLS 활성",
+      "passed": true
+    },
+    {
+      "check": "뷰 RLS 호출자 적용",
+      "passed": true
+    },
+    {
+      "check": "동시 소비 잔액 유실 없음",
+      "passed": true
+    },
+    {
+      "check": "동시 소비 재료 벡터 버전 유지",
+      "passed": true
+    },
+    {
+      "check": "냉장고 임시 데이터 제거",
+      "passed": true
+    },
+    {
+      "check": "이력 보호 트리거 활성",
+      "passed": true
+    }
+  ],
+  "final_counts": {
+    "fridges": 0,
+    "fridge_ingredients": 0,
+    "fridge_members": 0,
+    "profiles": 0,
+    "recipes": 1156,
+    "recipe_ingredients": 13122,
+    "recipe_steps": 6717,
+    "recipe_embeddings": 1156
+  },
+  "openai_api_calls": 0
+}

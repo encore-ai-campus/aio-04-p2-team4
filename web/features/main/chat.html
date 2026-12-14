@@ -1,0 +1,35 @@
+<main id="chat-page" class="chat-page app-view-fixed" hidden aria-labelledby="chat-title">
+  <h1 id="chat-title" class="sr-only" tabindex="-1">채팅</h1>
+  <aside id="chat-sidebar" class="chat-sidebar" aria-labelledby="chat-sidebar-title">
+    <div class="chat-sidebar-heading">
+      <h2 id="chat-sidebar-title">
+        <button id="chat-history-toggle" type="button" aria-controls="chat-history-panel" aria-expanded="false">
+          대화 목록
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+      </h2>
+      <button id="new-chat" class="chat-new-button" type="button" aria-label="새 대화" title="새 대화">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M6 3h12a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H9.6l-4.1 2.7A1 1 0 0 1 4 20.9v-2.4A4 4 0 0 1 2 15V7a4 4 0 0 1 4-4Zm5 4.5V10H8.5a1 1 0 1 0 0 2H11v2.5a1 1 0 1 0 2 0V12h2.5a1 1 0 1 0 0-2H13V7.5a1 1 0 1 0-2 0Z"/></svg>
+      </button>
+    </div>
+    <div class="chat-history-panel" id="chat-history-panel" hidden>
+      <p id="conversation-list-status" class="service-note" role="status"></p>
+      <nav id="conversation-list" class="conversation-list" aria-label="이전 대화 목록"></nav>
+    </div>
+  </aside>
+  <section class="chat-main" aria-labelledby="chat-title">
+    <div id="chat-scroll" class="chat-scroll">
+      <div id="chat-empty" class="chat-empty-state">
+        <h2>오늘은 무엇을 만들어볼까요?</h2>
+      </div>
+      <section class="results" id="results" aria-labelledby="chat-title" hidden>
+        <div id="conversation" role="log" aria-label="대화 내용" aria-live="polite"></div>
+      </section>
+    </div>
+    <p id="chat-status" class="chat-status" role="status" aria-live="polite"></p>
+    <template id="chat-waiting-message">에이밀이 답변을 준비하고 있어요<span class="chat-waiting-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></template>
+  </section>
+  <div id="chat-footer" class="chat-footer">
+    <div id="chat-composer-slot" class="chat-composer-slot"></div>
+  </div>
+</main>

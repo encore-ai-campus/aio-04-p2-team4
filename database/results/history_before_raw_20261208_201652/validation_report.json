@@ -1,0 +1,146 @@
+{
+  "checked_at": "2026-12-08T15:50:57.230429+09:00",
+  "api_total": 1156,
+  "saved_recipes": 1156,
+  "saved_ingredient_rows": 12943,
+  "saved_step_rows": 6717,
+  "recipes_ready_vectors": 1152,
+  "embedding_states": {
+    "ready": 1152,
+    "failed": 4
+  },
+  "blocked_vectors_from_source": [
+    {
+      "source_recipe_id": "691",
+      "title": "호박잎다슬기된장국",
+      "ingredients_raw": null
+    },
+    {
+      "source_recipe_id": "692",
+      "title": "양배추두부찜과 양파케첩소스",
+      "ingredients_raw": null
+    },
+    {
+      "source_recipe_id": "799",
+      "title": "채소 커리를 곁들인 팬케익",
+      "ingredients_raw": "."
+    },
+    {
+      "source_recipe_id": "831",
+      "title": "곤약 콩조림",
+      "ingredients_raw": null
+    }
+  ],
+  "storage_failures": 0,
+  "source_mapping_errors": [],
+  "invalid_quantity_unit_pairs": 0,
+  "invalid_step_image_urls": 0,
+  "unvalidated_constraints": 0,
+  "tables_and_rls": [
+    {
+      "table_name": "fridge_ingredients",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "fridge_members",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "fridges",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "profiles",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "recipe_embeddings",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "recipe_ingredients",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "recipe_steps",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "recipes",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "user_ingredient_preferences",
+      "rls_enabled": true
+    },
+    {
+      "table_name": "user_ingredient_preferences_embeddings",
+      "rls_enabled": true
+    }
+  ],
+  "demo_table_row_counts": {
+    "profiles": 0,
+    "user_ingredient_preferences": 0,
+    "user_ingredient_preferences_embeddings": 0,
+    "fridges": 0,
+    "fridge_members": 0,
+    "fridge_ingredients": 0
+  },
+  "ingredient_review_items": 511,
+  "recipes_requiring_ingredient_review": 144,
+  "inactive_ingredient_rows": 76,
+  "scope_note": "전 레시피·영양 필드·단계·재료 원문 대응과 전 ready 벡터의 입력/차원을 대조. 재료명 의미의 전문가 전수 검수는 아님.",
+  "final_embedding_states": {
+    "ready": 1152,
+    "failed": 4
+  },
+  "final_table_counts": {
+    "recipes": 1156,
+    "recipe_ingredients": 12943,
+    "recipe_steps": 6717,
+    "recipe_embeddings": 1156
+  },
+  "nutrition_null_counts": {
+    "serving_weight_g": 871,
+    "energy_kcal": 0,
+    "carbohydrate_g": 0,
+    "protein_g": 0,
+    "fat_g": 0,
+    "sodium_mg": 0
+  },
+  "idempotency_checks": {
+    "counts_before": {
+      "recipes": 1156,
+      "recipe_ingredients": 12943,
+      "recipe_steps": 6717
+    },
+    "counts_after": {
+      "recipes": 1156,
+      "recipe_ingredients": 12943,
+      "recipe_steps": 6717
+    },
+    "no_duplicate_rows": true,
+    "embedding_versions_and_states_unchanged": true,
+    "python_syntax_valid": true
+  },
+  "transaction_checks": {
+    "all_passed": true,
+    "checks": {
+      "fridge_add_marks_pending": true,
+      "quantity_change_does_not_invalidate": true,
+      "last_ingredient_removed_marks_empty": true,
+      "like_marks_pending": true,
+      "last_like_removed_marks_empty": true,
+      "dislike_to_exclude_no_embedding_change": true,
+      "stale_version_update_discarded": true
+    },
+    "test_rows_committed": 0
+  },
+  "rls_rollback_checks": {
+    "anon_sees_demo_profile": 0,
+    "authenticated_sees_demo_profile_before_auth_policies": 0,
+    "all_private_test_rows_hidden": true
+  },
+  "final_checked_at": "2026-12-08T15:53:45.883166+09:00",
+  "automatic_checks_passed": true
+}

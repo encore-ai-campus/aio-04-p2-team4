@@ -1,0 +1,37 @@
+{
+  "query": "달걀, 토마토",
+  "model": "text-embedding-3-small",
+  "dimensions": 384,
+  "results": [
+    {
+      "source_recipe_id": "582",
+      "title": "해물아란치니",
+      "embedding_text": "달걀, 레몬, 마늘, 밥, 빵가루, 새우, 샐러리, 소금, 양파, 어린잎, 오징어, 토마토",
+      "similarity": 0.709808346143458
+    },
+    {
+      "source_recipe_id": "652",
+      "title": "두부스테이크",
+      "embedding_text": "달걀, 당근, 두부, 레몬, 마늘, 새송이버섯, 소금, 양파, 올리브오일, 칵테일새우, 케일, 토마토, 파인애플",
+      "similarity": 0.687158073045219
+    },
+    {
+      "source_recipe_id": "1073",
+      "title": "바나나를 감싼 일본식 달걀말이",
+      "embedding_text": "달걀, 바나나, 소금, 전분",
+      "similarity": 0.660506129721264
+    },
+    {
+      "source_recipe_id": "700",
+      "title": "쑥호두달걀말이",
+      "embedding_text": "달걀, 당근, 소금, 쑥, 현미유, 호두",
+      "similarity": 0.658162693506155
+    },
+    {
+      "source_recipe_id": "584",
+      "title": "노른자크림 육회샐러드",
+      "embedding_text": "달걀, 두릅, 레몬, 마늘, 배, 설탕, 소고기 홍두깨살, 소금, 아보카도, 참기름, 크림치즈",
+      "similarity": 0.656756893624623
+    }
+  ]
+}

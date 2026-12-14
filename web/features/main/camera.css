@@ -1,0 +1,53 @@
+/* Use the existing form/preview styles with the camera's natural aspect ratio. */
+#camera-video { width: 100%; height: auto; }
+.camera-panel .rcpt-steps { justify-content: center; }
+.camera-panel .rcpt-actions { inline-size: min(100%, 22rem); }
+#camera-capture {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 0;
+  gap: 6px;
+  min-inline-size: min(100%, 8rem);
+  max-inline-size: 14rem;
+}
+#camera-capture svg { flex: none; width: 18px; height: 18px; }
+
+/* 사진 촬영·영수증 패널: 정민 영수증 확인 화면 디자인 (점선 카드, 단계 표시, 작은 안내 문구). 홈 패널 폭 그대로 */
+.rcpt { display: grid; gap: 12px; }
+.rcpt > .button-text { justify-self: start; }
+.rcpt .detail { margin: 0; }
+.rcpt-steps { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: .78rem; color: var(--muted); }
+.rcpt-steps li { display: flex; align-items: center; gap: 4px; }
+.rcpt-steps li + li::before { content: "→"; margin-right: 4px; color: var(--rule-strong); }
+.rcpt-steps span { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--clay-wash); color: var(--clay-button); font-size: .7rem; font-weight: 800; }
+.rcpt-upload, .rcpt-camera { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 22px 16px; border: 1.5px dashed var(--rule-strong); border-radius: 14px; text-align: center; }
+.rcpt-upload { cursor: pointer; }
+.rcpt-upload:hover, .rcpt-upload:focus-within { border-color: var(--clay); background: var(--clay-wash); }
+.rcpt-upload svg, .rcpt-camera-icon { width: 28px; height: 28px; fill: none; stroke: var(--clay-button); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.rcpt-upload span { font-size: .82rem; color: var(--muted); }
+.rcpt-camera .status { margin: 0; font-size: .88rem; color: var(--muted); }
+.rcpt-camera.live { padding: 10px; border-style: solid; }
+.rcpt-camera.live .rcpt-camera-icon { display: none; }
+.rcpt-video { width: 100%; height: auto; border-radius: 10px; background: var(--linen); }
+.rcpt-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.rcpt-actions button { min-height: 44px; padding: 0 18px; border-radius: 12px; }
+.rcpt-secondary { border: 1px solid var(--rule-strong); background: var(--paper); }
+.rcpt-fine { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.rcpt-frame { display: block; width: 100%; min-height: 200px; border: 0; background: transparent; }
+/* 기다리는 동안: 단계·지난 시간 */
+.rcpt-loading { display: grid; justify-items: center; gap: 8px; padding: 28px 16px; border: 1px solid var(--rule); border-radius: 14px; text-align: center; }
+.rcpt-spinner { width: 28px; height: 28px; border: 3px solid var(--clay-wash); border-top-color: var(--clay-button); border-radius: 50%; animation: rcpt-spin .9s linear infinite; }
+.rcpt-loading-steps { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: .78rem; color: var(--muted); }
+.rcpt-loading-steps li + li::before { content: "→"; margin-right: 6px; color: var(--rule-strong); }
+.rcpt-loading-steps .done { color: var(--muted); }
+.rcpt-loading-steps .now { color: var(--clay-button); font-weight: 700; }
+@keyframes rcpt-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .rcpt-spinner { animation-duration: 2.4s; } }
+/* 사진 인식(자동 구분) 화면: 영수증 화면과 같은 로딩 카드를 가운데에. 끝나거나 오류면 상태 문구만 */
+.rcpt-center { text-align: center; }
+.rcpt-analyze { display: grid; justify-items: center; text-align: center; }
+.rcpt-analyze > .rcpt-loading { width: 100%; box-sizing: border-box; }
+.rcpt-analyze:has(> .rcpt-loading) > .status { display: none; }
+.rcpt-analyze > .status { margin: 0; padding: 20px 16px; width: 100%; box-sizing: border-box; border: 1px solid var(--rule); border-radius: 14px; }
+.rcpt-actions [hidden] { display: none; }

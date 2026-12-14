@@ -1,0 +1,4 @@
+# 프로젝트 루트에서: python -m pip install -r modules/recipes/requirements.txt
+-r ../../requirements.txt
+python-dotenv>=1,<2
+faster-whisper>=1.2,<2

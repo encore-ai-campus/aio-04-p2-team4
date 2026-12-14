@@ -1,0 +1,531 @@
+{
+  "checked_at": "2026-12-08T21:32:01.867206+09:00",
+  "ingredient_rows_before": 12943,
+  "ingredient_rows_after": 13122,
+  "csv_rows": 13127,
+  "csv_rows_with_saved_ingredient": 13122,
+  "csv_contains_every_db_row_once": true,
+  "csv_db_and_raw_errors": [],
+  "unchanged_other_tables": {
+    "recipes": true,
+    "recipe_steps": true,
+    "recipe_embeddings": true
+  },
+  "examples_passed": 45,
+  "example_count": 45,
+  "remaining_reviews": [
+    {
+      "source_recipe_id": "3069",
+      "recipe_title": "새우살토마토스튜",
+      "reason": "재료명 분리 확인 필요",
+      "raw_ingredient": "10g"
+    },
+    {
+      "source_recipe_id": "691",
+      "recipe_title": "호박잎다슬기된장국",
+      "reason": "재료 원문 없음 또는 기호뿐임",
+      "raw_ingredient": ""
+    },
+    {
+      "source_recipe_id": "692",
+      "recipe_title": "양배추두부찜과 양파케첩소스",
+      "reason": "재료 원문 없음 또는 기호뿐임",
+      "raw_ingredient": ""
+    },
+    {
+      "source_recipe_id": "799",
+      "recipe_title": "채소 커리를 곁들인 팬케익",
+      "reason": "재료 원문 없음 또는 기호뿐임",
+      "raw_ingredient": "."
+    },
+    {
+      "source_recipe_id": "831",
+      "recipe_title": "곤약 콩조림",
+      "reason": "재료 원문 없음 또는 기호뿐임",
+      "raw_ingredient": ""
+    }
+  ],
+  "unit_counts": [
+    {
+      "unit_code_ver1": "cc",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "cm",
+      "count": 5
+    },
+    {
+      "unit_code_ver1": "g",
+      "count": 11586
+    },
+    {
+      "unit_code_ver1": "mg",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "ml",
+      "count": 114
+    },
+    {
+      "unit_code_ver1": "t",
+      "count": 7
+    },
+    {
+      "unit_code_ver1": "T",
+      "count": 4
+    },
+    {
+      "unit_code_ver1": "ts",
+      "count": 34
+    },
+    {
+      "unit_code_ver1": "Ts",
+      "count": 168
+    },
+    {
+      "unit_code_ver1": "개",
+      "count": 425
+    },
+    {
+      "unit_code_ver1": "공기",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "단",
+      "count": 2
+    },
+    {
+      "unit_code_ver1": "대",
+      "count": 7
+    },
+    {
+      "unit_code_ver1": "마리",
+      "count": 43
+    },
+    {
+      "unit_code_ver1": "모",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "봉",
+      "count": 2
+    },
+    {
+      "unit_code_ver1": "봉지",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "뿌리",
+      "count": 8
+    },
+    {
+      "unit_code_ver1": "알",
+      "count": 37
+    },
+    {
+      "unit_code_ver1": "약간",
+      "count": 64
+    },
+    {
+      "unit_code_ver1": "잎",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "장",
+      "count": 95
+    },
+    {
+      "unit_code_ver1": "적당량",
+      "count": 137
+    },
+    {
+      "unit_code_ver1": "조각",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "줄",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "줄기",
+      "count": 2
+    },
+    {
+      "unit_code_ver1": "줌",
+      "count": 11
+    },
+    {
+      "unit_code_ver1": "쪽",
+      "count": 20
+    },
+    {
+      "unit_code_ver1": "캔",
+      "count": 2
+    },
+    {
+      "unit_code_ver1": "컵",
+      "count": 49
+    },
+    {
+      "unit_code_ver1": "톨",
+      "count": 1
+    },
+    {
+      "unit_code_ver1": "팩",
+      "count": 5
+    },
+    {
+      "unit_code_ver1": "포기",
+      "count": 2
+    }
+  ],
+  "constraints": [
+    {
+      "conname": "recipe_ingredients_ingredient_name_check",
+      "definition": "CHECK ((btrim(ingredient_name) <> ''::text))"
+    },
+    {
+      "conname": "recipe_ingredients_pkey",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "conname": "recipe_ingredients_quantity_ver1_check",
+      "definition": "CHECK ((quantity_ver1 > (0)::numeric))"
+    },
+    {
+      "conname": "recipe_ingredients_quantity_ver1_unit_check",
+      "definition": "CHECK (((unit_code_ver1 IS NULL) OR (quantity_ver1 IS NOT NULL) OR (unit_code_ver1 = ANY (ARRAY['적당량'::text, '약간'::text, '적당히'::text, '조금'::text]))))"
+    },
+    {
+      "conname": "recipe_ingredients_quantity_ver2_check",
+      "definition": "CHECK ((quantity_ver2 > (0)::numeric))"
+    },
+    {
+      "conname": "recipe_ingredients_quantity_ver2_unit_check",
+      "definition": "CHECK (((unit_code_ver2 IS NULL) OR (quantity_ver2 IS NOT NULL) OR (unit_code_ver2 = ANY (ARRAY['적당량'::text, '약간'::text, '적당히'::text, '조금'::text]))))"
+    },
+    {
+      "conname": "recipe_ingredients_raw_ingredient_check",
+      "definition": "CHECK ((btrim(raw_ingredient) <> ''::text))"
+    },
+    {
+      "conname": "recipe_ingredients_raw_text_check",
+      "definition": "CHECK ((btrim(raw_text) <> ''::text))"
+    },
+    {
+      "conname": "recipe_ingredients_recipe_id_fkey",
+      "definition": "FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "recipe_ingredients_unit_code_ver1_check",
+      "definition": "CHECK (((unit_code_ver1 IS NULL) OR (btrim(unit_code_ver1) <> ''::text)))"
+    },
+    {
+      "conname": "recipe_ingredients_unit_code_ver2_check",
+      "definition": "CHECK (((unit_code_ver2 IS NULL) OR (btrim(unit_code_ver2) <> ''::text)))"
+    }
+  ],
+  "samples": [
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "양파(30g)",
+      "quantity_ver1": "30.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "228",
+      "recipe_title": "연어주먹밥튀김"
+    },
+    {
+      "ingredient_name": "레몬즙",
+      "raw_ingredient": "레몬즙(15g)",
+      "quantity_ver1": "15.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "228",
+      "recipe_title": "연어주먹밥튀김"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "다진 마늘(10g)",
+      "quantity_ver1": "10.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "228",
+      "recipe_title": "연어주먹밥튀김"
+    },
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "[ 2인분 ] 양파(½개)",
+      "quantity_ver1": "0.500",
+      "unit_code_ver1": "개",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3264",
+      "recipe_title": "돼지고기 포두부 파스타"
+    },
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "양파(1개)",
+      "quantity_ver1": "1.000",
+      "unit_code_ver1": "개",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3262",
+      "recipe_title": "단호박 양고기볶음"
+    },
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "양파 15g",
+      "quantity_ver1": "15.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3069",
+      "recipe_title": "새우살토마토스튜"
+    },
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "[ 2인분 ] 양파(3개)",
+      "quantity_ver1": "3.000",
+      "unit_code_ver1": "개",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3276",
+      "recipe_title": "닭봉 로제스튜"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "마늘(5쪽)",
+      "quantity_ver1": "5.000",
+      "unit_code_ver1": "쪽",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3276",
+      "recipe_title": "닭봉 로제스튜"
+    },
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "양파 8g",
+      "quantity_ver1": "8.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "1046",
+      "recipe_title": "태국식 불고기 샐러드"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "마늘 1g",
+      "quantity_ver1": "1.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "1046",
+      "recipe_title": "태국식 불고기 샐러드"
+    },
+    {
+      "ingredient_name": "타바스코",
+      "raw_ingredient": "타바스코 1g",
+      "quantity_ver1": "1.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "1046",
+      "recipe_title": "태국식 불고기 샐러드"
+    },
+    {
+      "ingredient_name": "올리브오일",
+      "raw_ingredient": "[카레오일]올리브오일 1g",
+      "quantity_ver1": "1.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "1046",
+      "recipe_title": "태국식 불고기 샐러드"
+    },
+    {
+      "ingredient_name": "통조림 연어",
+      "raw_ingredient": "통조림 연어(1캔=130g)",
+      "quantity_ver1": "1.000",
+      "unit_code_ver1": "캔",
+      "quantity_ver2": "130.000",
+      "unit_code_ver2": "g",
+      "source_recipe_id": "228",
+      "recipe_title": "연어주먹밥튀김"
+    },
+    {
+      "ingredient_name": "2배 양조식초",
+      "raw_ingredient": "2배 양조식초 1.5g",
+      "quantity_ver1": "1.500",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3084",
+      "recipe_title": "두부튀김&무소스"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "마늘(7~8쪽)",
+      "quantity_ver1": "7.000",
+      "unit_code_ver1": "쪽",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3262",
+      "recipe_title": "단호박 양고기볶음"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "다진 마늘(2ts)",
+      "quantity_ver1": "2.000",
+      "unit_code_ver1": "ts",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3262",
+      "recipe_title": "단호박 양고기볶음"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "마늘(6~7쪽)",
+      "quantity_ver1": "6.000",
+      "unit_code_ver1": "쪽",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3264",
+      "recipe_title": "돼지고기 포두부 파스타"
+    },
+    {
+      "ingredient_name": "소면",
+      "raw_ingredient": "3가지색 소면(분홍, 초록, 흰색) 각 25g씩",
+      "quantity_ver1": "75.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "327",
+      "recipe_title": "삼색소면"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "마늘 10g",
+      "quantity_ver1": "10.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "327",
+      "recipe_title": "삼색소면"
+    },
+    {
+      "ingredient_name": "파프리카",
+      "raw_ingredient": "파프리카(빨강, 노랑 각 ⅓개)",
+      "quantity_ver1": "0.333",
+      "unit_code_ver1": "개",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "3276",
+      "recipe_title": "닭봉 로제스튜"
+    },
+    {
+      "ingredient_name": "통조림 홀토마토",
+      "raw_ingredient": "통조림 홀토마토(2캔=822g)",
+      "quantity_ver1": "2.000",
+      "unit_code_ver1": "캔",
+      "quantity_ver2": "822.000",
+      "unit_code_ver2": "g",
+      "source_recipe_id": "3276",
+      "recipe_title": "닭봉 로제스튜"
+    },
+    {
+      "ingredient_name": "3배 식초",
+      "raw_ingredient": "3배 식초 0.5g",
+      "quantity_ver1": "0.500",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "724",
+      "recipe_title": "연근배추홍시샐러드"
+    },
+    {
+      "ingredient_name": "봄동",
+      "raw_ingredient": "재료 1인분 봄동 10g",
+      "quantity_ver1": "10.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "774",
+      "recipe_title": "봄주먹밥"
+    },
+    {
+      "ingredient_name": "주먹밥",
+      "raw_ingredient": "주먹밥",
+      "quantity_ver1": null,
+      "unit_code_ver1": null,
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "774",
+      "recipe_title": "봄주먹밥"
+    },
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "다진양파 14g",
+      "quantity_ver1": "14.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "774",
+      "recipe_title": "봄주먹밥"
+    },
+    {
+      "ingredient_name": "마늘",
+      "raw_ingredient": "다진마늘 4g",
+      "quantity_ver1": "4.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "774",
+      "recipe_title": "봄주먹밥"
+    },
+    {
+      "ingredient_name": "흰후춧가루",
+      "raw_ingredient": "흰후춧가루 0.1g",
+      "quantity_ver1": "0.100",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "881",
+      "recipe_title": "낙지 잣소스 냉채"
+    },
+    {
+      "ingredient_name": "레몬즙",
+      "raw_ingredient": "레몬즙 5g",
+      "quantity_ver1": "5.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "881",
+      "recipe_title": "낙지 잣소스 냉채"
+    },
+    {
+      "ingredient_name": "양파",
+      "raw_ingredient": "양파 1cm 정사각형 14g",
+      "quantity_ver1": "14.000",
+      "unit_code_ver1": "g",
+      "quantity_ver2": null,
+      "unit_code_ver2": null,
+      "source_recipe_id": "939",
+      "recipe_title": "알파벳 스프"
+    }
+  ],
+  "python_syntax_valid": true,
+  "embedding_api_calls": 0,
+  "database_constraint_checks": {
+    "quantity_without_unit": true,
+    "qualitative_unit_without_quantity": true,
+    "unknown_quantity_regular_unit": true,
+    "zero_quantity": true,
+    "negative_quantity": true
+  },
+  "test_rows_committed": 0,
+  "all_checks_passed": true
+}

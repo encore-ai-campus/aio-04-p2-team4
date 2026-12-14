@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>에이밀 · 마이페이지</title>
+  <script src="/aimeal/shared/theme.js?v=1"></script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ink: light-dark(#26221f,#f7efe7);
+      --paper: light-dark(#fff,#181512);
+      --card: light-dark(#fcf9f6,#24201b);
+      --linen: light-dark(#f7f3ef,#211b17);
+      --line: light-dark(#e5ded7,#52443a);
+      --muted: light-dark(#62574f,#c5b6ab);
+      --accent: light-dark(#a33a12,#ffa172);
+      --clay-deep: var(--accent);
+      --clay-wash: light-dark(#fff0e7,#44271a);
+      --rule-strong: light-dark(#bbaea4,#76665b);
+      --font: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      font: 16px/1.5 var(--font);
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 650px; margin-inline: auto; padding-inline: 1rem; }
+    .split, .actions { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; }
+    .split { justify-content: space-between; }
+    .temporary-home { padding-block: 2rem; justify-items: center; text-align: center; }
+    fieldset { margin: 0; padding: 0; border: 0; }
+    legend { font-weight: 600; }
+    .allergy-options { display: flex; align-items: center; gap: 1.15rem; }
+    .allergy-options label.check { flex: 0 0 auto; white-space: nowrap; }
+    .allergy-options input[type="radio"] { margin: 0; }
+    [hidden] { display: none !important; }
+    main { padding-top: 1rem; padding-bottom: 5.5rem; }
+    #page, .box, form { display: grid; gap: .85rem; }
+    h1, h2, p { margin: 0; }
+    h1 { line-height: 1.25; font-size: 1.55rem; }
+    h2 { font-size: 1.06rem; }
+    .profile-welcome { text-align: center; }
+    .hint, .crumb, dt { color: var(--muted); font-size: .875rem; }
+    #feedback { color: var(--accent); font-weight: 650; margin-bottom: .5rem; }
+    #feedback:empty { margin-bottom: 0; }
+    .box, form { background: var(--card); border: 1px solid var(--line); border-radius: 13px; padding: 1rem; }
+    dl { margin: 0; display: grid; gap: .45rem; }
+    dl > div { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: .55rem; }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    button {
+      min-height: 44px; padding: .42rem .72rem; border: 1px solid var(--line); border-radius: 9px;
+      color: var(--accent); background: var(--card); font: inherit; font-size: .875rem; font-weight: 650;
+      cursor: pointer;
+    }
+    button.primary { color: #fff; background: #b74411; border-color: #b74411; }
+    button.quiet { border-color: transparent; background: transparent; }
+    .nickname-check { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: .5rem; }
+    .nickname-message:empty { display: none; }
+    .nickname-message[data-state="available"] { color: #28633d; }
+    .nickname-message[data-state="taken"] { color: #9d2424; }
+    .account-links button { text-decoration: underline; }
+    button.danger { color: #9d2424; }
+    button.danger.primary { color: #fff; background: #9d2424; border-color: #9d2424; }
+    button:disabled { opacity: .6; cursor: wait; }
+    label { display: grid; font-weight: 600; gap: .25rem; }
+    label.check { display: flex; align-items: center; gap: .55rem; min-height: 44px; }
+    input:not([type=checkbox]):not([type=radio]), select {
+      width: 100%; min-width: 0; min-height: 44px; padding: .45rem .55rem; font: inherit;
+      color: inherit; background: var(--paper); border: 1px solid var(--line); border-radius: 9px;
+    }
+    .consumption-rank { list-style: none; margin: 0; padding: 0; font-size: .875rem; }
+    .consumption-row {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) minmax(3rem, 12%);
+      align-items: center; gap: clamp(.35rem, 2vw, .75rem);
+    }
+    .consumption-rank > li { padding-block: .4rem; border-bottom: 1px solid var(--line); }
+    .consumption-rank > li:last-child { border-bottom: 0; }
+    .consumption-label { display: grid; overflow-wrap: anywhere; }
+    .consumption-amount, .consumption-axis { color: var(--muted); font-size: .75rem; }
+    .consumption-axis { grid-column: 2; position: relative; display: flex; justify-content: space-between; }
+    .consumption-tick { position: absolute; inset-inline-start: var(--position); transform: translateX(-50%); }
+    .consumption-count { text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .consumption-track {
+      height: .55rem; border-radius: 999px; background: light-dark(#eadfd6, #614333);
+    }
+    .consumption-bar {
+      display: block; height: 100%; border-radius: inherit; background: var(--accent); width: var(--position);
+    }
+    .consumption-summary { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,9rem),1fr)); gap: 1rem; padding-block: 1rem; margin-block: 1rem; border-block: 1px solid var(--line); }
+    .consumption-summary > div { display: block; min-width: 0; }
+    .consumption-summary dt { color: var(--muted); font-size: .8125rem; }
+    .consumption-summary dd { color: var(--accent); font-size: clamp(1.5rem,4vw,2rem); font-weight: 700; font-variant-numeric: tabular-nums; }
+    .consumption-summary small { display: block; color: var(--muted); font-size: .75rem; }
+    .consumption-section-title { margin-block: 1rem .4rem; font-size: 1rem; }
+    .consumption-totals { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; list-style: none; padding: 0; margin: .75rem 0; font-size: .875rem; }
+    .consumption-totals li { overflow-wrap: anywhere; }
+    .consumption-quantity-section { border-top: 1px solid var(--line); margin-top: 1rem; }
+  </style>
+  <link rel="stylesheet" href="/aimeal/shared/app-shell.css?v=9">
+  <link rel="stylesheet" href="/aimeal/shared/notifications.css?v=2">
+  <script src="/aimeal/shared/notifications.js?v=1" defer></script>
+  <script src="/aimeal/shared/standalone-notifications.js?v=5" defer></script>
+</head>
+<body>
+  <header class="aimeal-header" data-app-header="account"></header>
+  <script src="/aimeal/shared/menu.js?v=3"></script>
+  <script src="/aimeal/shared/app-shell.js?v=8"></script>
+  <main class="app-view">
+    <h1 id="profile-title" class="aimeal-page-title" data-title-icon="account" tabindex="-1" hidden><span></span></h1>
+    <p id="feedback" role="status"></p>
+    <div id="page"></div>
+  </main>
+  <script>
+    'use strict';
+
+    const page = document.querySelector('#page');
+    const headingElement = document.querySelector('#profile-title');
+    const feedback = document.querySelector('#feedback');
+    const accountButton = document.querySelector('[data-action="account"]');
+    const profileFields = {
+      name: '닉네임', email: '이메일', birth: '생년월일', diet: '선호 식단',
+      allergy_status: '알레르기 유무', allergy: '알레르기 음식',
+      excluded_ingredients: '제외 재료', shared: '가족 공동 요리 적용'
+    };
+    const allergyLabels = {yes:'있음',no:'없음'};
+    const diets = [
+      '일반 식단', '한식', '일식', '중식', '고단백 식단',
+      '저탄수 식단', '저염 식단', '간편 식단', '비건 식단', '유제품·달걀 허용 채식'
+    ];
+    let profile = null;
+    let accountName;
+    let draft = null;
+    let editSection = 'personal';
+    let candidate = null;
+    let busy = false;
+    const escape = value => String(value ?? '').replace(/[&<>"']/g, character =>
+      ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[character]
+    );
+
+    async function request(path, method = 'GET', data) {
+      const options = {method, cache:'no-store'};
+      if (data !== undefined) {
+        options.headers = {'Content-Type':'application/json'};
+        options.body = JSON.stringify(data);
+      }
+      const response = await fetch('/api' + path, options);
+      if (response.status === 204) return;
+      const body = await response.json();
+      if (!response.ok) {
+        const message = typeof body.detail === 'string' ?
+          body.detail : '입력한 내용을 확인해 주세요.';
+        throw Object.assign(new Error(message), {status:response.status});
+      }
+      return body;
+    }
+
+    function show(path, heading, body) {
+      const breadcrumb = path ? '<p class="crumb">'+path+'</p>' : '';
+      headingElement.querySelector('span').textContent = heading;
+      headingElement.hidden = false;
+      page.innerHTML = breadcrumb+body;
+      const nickname = profile?.name;
+      const accountLabel = nickname || '로그인';
+      accountButton.textContent = accountLabel;
+      accountButton.title = accountLabel;
+      accountButton.toggleAttribute('data-profile-ready', Boolean(profile));
+      if (accountName !== nickname) {
+        accountName = nickname;
+        window.dispatchEvent(new Event('aimeal:auth-changed'));
+      }
+      headingElement.focus();
+    }
+
+    function button(label, action, style = '', key = '') {
+      return '<button type="button" class="'+style+'" data-action="'+action+
+        '" data-key="'+escape(key)+'">'+escape(label)+'</button>';
+    }
+
+    function input(label, name, value = '', attrs = '') {
+      return '<label>'+label+'<input name="'+name+'" value="'+escape(value)+'" '+attrs+'></label>';
+    }
+
+    const actions = (...items) => '<div class="actions">'+items.join('')+'</div>';
+    const form = (action, body) => '<form data-action="'+action+'">'+body+'</form>';
+    const submit = (label, style = 'primary') => '<button type="submit" class="'+style+'">'+label+'</button>';
+    const box = content => '<section class="box">'+content+'</section>';
+
+    function values(pairs) {
+      return '<dl>'+pairs.map(([label,value]) =>
+        '<div><dt>'+escape(label)+'</dt><dd>'+escape(value ?? '미입력')+'</dd></div>'
+      ).join('')+'</dl>';
+    }
+
+    function showAuth(signup = false, email = '') {
+      const credentials = input('이메일','email',email,'required type="email" maxlength="254" autocomplete="username"')+
+        input('비밀번호','password','','required type="password" maxlength="128" '+
+          (signup?'minlength="8" autocomplete="new-password"':'autocomplete="current-password"'));
+      if (signup) {
+        show('헤더 로그인 › 회원가입','회원가입',form('signup',
+          '<div class="nickname-check">'+
+          input('닉네임','name','','required maxlength="40" autocomplete="nickname" aria-describedby="nickname-message"')+
+          button('중복 확인','check-nickname')+'</div>'+
+          '<p id="nickname-message" class="hint nickname-message" role="status"></p>'+
+          credentials+
+          input('비밀번호 확인','confirmation','','required type="password" minlength="8" maxlength="128" autocomplete="new-password"')+
+          '<p class="hint">생년월일과 선호 식단은 가입 후 내 정보에서 입력할 수 있어요.</p>'+
+          actions('<button type="submit" class="primary" disabled>가입하기</button>',
+            button('로그인으로 돌아가기','login','quiet'))));
+      } else {
+        show('헤더 › 로그인','로그인',form('login',credentials+
+          actions(submit('로그인'),button('회원가입','signup','quiet'))+
+          '<div class="actions account-links">'+button('로그인 이메일 찾기','find-email','quiet')+
+          button('비밀번호 재설정','request-recovery','quiet')+'</div>'));
+      }
+    }
+
+    function showNicknameResult(signupForm, available, message = '') {
+      const status = signupForm.querySelector('#nickname-message');
+      const field = signupForm.elements.namedItem('name');
+      if (available) signupForm.dataset.checkedNickname = field.value;
+      else delete signupForm.dataset.checkedNickname;
+      signupForm.querySelector('button[type=submit]').disabled = !available;
+      field.setAttribute('aria-invalid', available === false ? 'true' : 'false');
+      status.dataset.state = available === true ? 'available' : available === false ? 'taken' : '';
+      status.textContent = message;
+    }
+
+    async function checkNickname() {
+      const signupForm = page.querySelector('form[data-action="signup"]');
+      const field = signupForm.elements.namedItem('name');
+      const value = field.value;
+      showNicknameResult(signupForm,null);
+      if (!value.trim()) {
+        showNicknameResult(signupForm,false,'닉네임을 입력해 주세요.');
+        field.focus();
+        return;
+      }
+      const {available} = await request('/auth/nickname-check','POST',{name:value});
+      if (field.value !== value) return;
+      showNicknameResult(signupForm,available,available ?
+        '사용할 수 있는 닉네임이에요.' : '이미 사용 중인 닉네임이에요.');
+    }
+
+    function showEmailLookup() {
+      show('로그인 › 로그인 이메일 찾기','로그인 이메일 찾기',
+        box('<p>사용하는 메일함에서 ‘에이밀’ 또는 ‘가입 확인’을 검색해 주세요.</p>'+
+          '<p>에이밀 가입 확인 메일의 받는 사람 주소가 로그인 이메일이에요.</p>'+
+          actions(button('로그인으로 돌아가기','confirmed-login','quiet'))));
+    }
+
+    function showSignupResult(email) {
+      show('헤더 로그인 › 회원가입','가입 요청을 확인했어요',
+        box('<p>처음 가입하셨다면 메일함에서 확인 링크를 찾아주세요.</p>'+
+          '<p>이미 가입하셨다면 로그인하거나 비밀번호를 재설정해 주세요.</p>'+
+          actions(button('로그인으로 이동','signup-result-login','primary',email),
+            button('비밀번호 재설정','request-recovery','quiet',email))));
+    }
+
+    function showRecoveryRequest(email = '') {
+      show('로그인 › 비밀번호 재설정','비밀번호 재설정',form('request-recovery',
+        input('가입 이메일','email',email,'required type="email" maxlength="254" autocomplete="email"')+
+        actions(submit('재설정 메일 보내기'),button('로그인으로 돌아가기','confirmed-login','quiet'))));
+    }
+
+    async function handleRecoveryLink() {
+      const query = new URLSearchParams(location.search);
+      const fragment = new URLSearchParams(location.hash.slice(1));
+      if (location.search || location.hash) history.replaceState(null,'',location.pathname);
+      const code = query.get('code');
+      const localToken = fragment.get('local_token');
+      try {
+        if ((!code && !localToken) || query.has('error') || fragment.has('error')) {
+          throw new Error();
+        }
+        await request('/auth/recovery/open','POST',{code,local_token:localToken});
+        show('로그인 › 비밀번호 재설정','새 비밀번호 설정',form('complete-recovery',
+          input('새 비밀번호','password','','required type="password" minlength="8" maxlength="128" autocomplete="new-password"')+
+          input('새 비밀번호 확인','confirmation','','required type="password" minlength="8" maxlength="128" autocomplete="new-password"')+
+          actions(submit('새 비밀번호 저장'),button('로그인으로 돌아가기','confirmed-login','quiet'))));
+      } catch (error) {
+        show('로그인 › 비밀번호 재설정','재설정 링크를 사용할 수 없어요',
+          box('<p>이메일을 요청한 브라우저에서 링크를 열어 주세요. 링크가 만료됐으면 새 메일을 요청해 주세요.</p>'+
+            actions(button('재설정 메일 다시 요청','request-recovery','primary'),
+              button('로그인으로 돌아가기','confirmed-login','quiet'))));
+      }
+    }
+
+    function showWithdrawal() {
+      show('마이페이지 › 회원탈퇴','회원탈퇴',form('withdraw',
+        '<p>탈퇴하면 계정과 프로필 설정, 냉장고 초대 정보가 삭제돼요. 삭제한 계정은 복구할 수 없어요.</p>'+
+        '<p class="hint">본인 소유 냉장고가 있다면 탈퇴를 진행할 수 없어요.</p>'+
+        input('현재 비밀번호','password','','required type="password" maxlength="128" autocomplete="current-password"')+
+        actions(submit('계정 삭제','primary danger'),button('취소','account','quiet'))));
+    }
+
+    function showEmailConfirmation(heading, message) {
+      show('',heading,box('<p>'+message+'</p>'+
+        actions(button('로그인으로 이동','confirmed-login','primary'))));
+    }
+
+    async function handleConfirmationLink() {
+      document.title = '에이밀 · 이메일 확인';
+      const query = new URLSearchParams(location.search);
+      const fragment = new URLSearchParams(location.hash.slice(1));
+      if (location.search || location.hash) history.replaceState(null,'',location.pathname);
+      const token = fragment.get('access_token');
+      const hasError = [query,fragment].some(params => params.has('error') || params.has('error_code'));
+      if (!hasError && (!token || fragment.get('type') !== 'signup')) {
+        showEmailConfirmation('가입 확인 메일을 열어 주세요',
+          '가입할 때 받은 메일에서 확인 링크를 눌러 주세요.');
+        return;
+      }
+      if (!hasError) {
+        const verified = await fetch('/api/auth/confirm-email', {
+          method:'POST', headers:{Authorization:'Bearer '+token},
+          cache:'no-store', credentials:'omit', redirect:'error'
+        }).then(response => response.ok, () => false);
+        if (verified) {
+          showEmailConfirmation('이메일 인증이 완료됐어요',
+            '가입한 이메일과 비밀번호로 다시 로그인해 주세요.');
+          return;
+        }
+      }
+      showEmailConfirmation('가입 확인 링크를 사용할 수 없어요',
+        '이미 확인했다면 로그인해 주세요. 확인 전이라면 가장 최근에 받은 가입 확인 메일을 열어 주세요.');
+    }
+
+    function showStats(data, summary) {
+      const items = (summary?.top_ingredients ?? data ?? []).slice(0, 5);
+      const formatCount = new Intl.NumberFormat('ko-KR');
+      const formatAmount = new Intl.NumberFormat('ko-KR', {maximumFractionDigits: 6});
+      const count = (value,unit) => value == null ? '—' : formatCount.format(value)+unit;
+      const period = summary?.period_start && summary?.period_end
+        ? '최근 30일 · '+summary.period_start.replaceAll('-','. ')+' ~ '+summary.period_end.replaceAll('-','. ') : '최근 30일';
+      const title = '<h2>나의 식재료 통계</h2><p class="hint">'+escape(period)+'</p>'+
+        '<dl class="consumption-summary">'+
+        '<div><dt>재료 사용 기록</dt><dd>'+count(summary?.usage_record_count,'건')+'</dd></div>'+
+        '<div><dt>사용한 재료 종류</dt><dd>'+count(summary?.ingredient_kind_count,'종')+'</dd></div>'+
+        '<div><dt>냉장고 삭제 기록</dt><dd>'+count(summary?.removal_record_count,'건')+'</dd><small>사용 완료·폐기 / 잘못 등록 제외</small></div></dl>';
+      const highest = Math.max(1,...items.map(item => item.uses));
+      const intervals = Math.min(3, Math.max(1, highest));
+      const step = Math.ceil(Math.max(1, highest) / intervals);
+      const scale = step * intervals;
+      const ticks = Array.from({length: intervals - 1}, (_, index) => {
+        const interval = index + 1;
+        return '<span class="consumption-tick" style="--position:'+interval / intervals * 100+'%">'+
+          formatCount.format(interval * step)+'</span>';
+      }).join('');
+      const ranks = items.map(item => {
+        return '<li class="consumption-row"><div class="consumption-label"><strong>'+escape(item.name)+'</strong>'+
+          '</div>'+
+          '<div class="consumption-track" aria-hidden="true"><span class="consumption-bar" style="--position:'+
+          item.uses / scale * 100+'%"></span></div>'+
+          '<strong class="consumption-count">'+formatCount.format(item.uses)+'회</strong></li>';
+      }).join('');
+      const graph = items.length ? '<div><ol class="consumption-rank" role="list" aria-label="사용 횟수 순위">'+ranks+'</ol>'+
+        '<div class="consumption-row" aria-hidden="true"><div class="consumption-axis"><span>0</span>'+
+        ticks+'<span>'+formatCount.format(scale)+'회</span></div></div>'+
+        '</div>' : '<p>아직 소비 이력이 없어요. 사용 완료 또는 조리 완료 후 확인해 주세요.</p>';
+      const totals = (summary?.ingredient_totals ?? []).map(item => {
+        const amounts = item.amounts.map(amount => amount.total === null ? '수량 미상' :
+          formatAmount.format(amount.total)+(amount.unit ?? '')+(amount.unknown_count > 0 ? ' + 수량 미상' : '')).join(' + ');
+        return '<li><strong>'+escape(item.name)+'</strong> '+escape(amounts)+'</li>';
+      }).join('');
+      return box(title+'<h3 class="consumption-section-title">자주 사용한 재료 TOP 5</h3>'+
+        '<p class="hint">같은 조리에서 같은 재료를 여러 묶음 사용해도 1회로 집계해요.</p>'+graph+
+        '<section class="consumption-quantity-section"><h3 class="consumption-section-title">재료별 누적 사용량</h3>'+
+        (totals ? '<ul class="consumption-totals">'+totals+'</ul>' : '<p class="hint">아직 집계할 사용량이 없어요.</p>')+'</section>'+
+        '<p class="hint">사용 완료·조리 완료만 소비로 집계해요. 삭제 기록은 재료별 사용 완료·폐기 횟수이며, 사용 완료는 두 수치에 모두 포함돼요. 서로 다른 단위는 합산하지 않아요.</p>');
+    }
+
+    function showHome() {
+      draft = null;
+      candidate = null;
+      show('에이밀','홈', '<section class="box temporary-home"><h2>에이밀에 오신 것을 환영해요</h2>'+
+        '<p class="hint">팀 홈 화면 연결 전까지 사용하는 임시 홈입니다.</p>'+
+        button(profile?'마이페이지':'로그인','account','primary')+'</section>');
+    }
+
+    async function showProfile() {
+      profile = await request('/profile/me');
+      const {received} = await request('/profile/members');
+      const pending = received.filter(invite => invite.status === 'pending').length;
+      show('','마이페이지',
+        '<p class="profile-welcome">'+escape(profile.name)+'님, 에이밀에 오신 것을 환영해요.</p>'+
+        box('<div class="split"><h2>나의 개인정보</h2>'+button('정보 수정','edit-personal','quiet')+'</div>'+
+          values([['닉네임',profile.name],['이메일',profile.email],['생년월일',profile.birth]]))+
+        box('<div class="split"><h2>냉장고 구성원</h2>'+button('구성원 관리','members')+'</div>'+
+          '<p class="hint">가입 이메일로 초대하고 받은 초대를 확인하세요.</p>'+
+          (pending ? actions(button('받은 초대 '+pending+'건','inbox')) : ''))+
+        box('<div class="split"><h2>선호 식단과 알레르기</h2>'+button('식단 수정','edit-diet','quiet')+'</div>'+values([
+          ['선호 식단',profile.diet],
+          ['알레르기 유무',allergyLabels[profile.allergy_status] || '미설정'],
+          ...(profile.allergy_status === 'yes' ? [['알레르기 음식',profile.allergy]] : []),
+          ...(!profile.allergy_status && profile.allergy ? [['기존 알레르기·제외 재료',profile.allergy]] : []),
+          ['제외 재료',profile.excluded_ingredients || '없음'],
+          ['가족 공동 요리에 적용',profile.shared?'허용':'허용 안 함']
+        ]))+
+        showStats(profile.consumption, profile.consumption_statistics)+
+        actions(button('로그아웃','logout','quiet'))+
+        '<div class="account-links">'+button('회원탈퇴','withdraw','quiet danger')+'</div>');
+    }
+
+    function showEdit() {
+      const p = draft ?? profile;
+      if (editSection === 'personal') {
+        show('마이페이지 › 개인정보 수정','개인정보 수정',form('edit',
+          input('닉네임','name',p.name,'required maxlength="40" autocomplete="nickname"')+
+          input('이메일','email',p.email,'required type="email" maxlength="254"')+
+          input('생년월일','birth',p.birth,'type="date"')+
+          actions(submit('변경 내용 확인'),button('마이페이지로 돌아가기','account','quiet'))));
+        return;
+      }
+      const availableDiets = p.diet && !diets.includes(p.diet) ? [p.diet, ...diets] : diets;
+      const options = availableDiets.map(diet =>
+        '<option'+(diet===p.diet?' selected':'')+'>'+escape(diet)+'</option>').join('');
+      show('마이페이지 › 식단 수정','선호 식단과 알레르기 수정',form('edit',
+        '<label>선호 식단<select name="diet">'+options+'</select></label>'+
+        '<fieldset><legend>알레르기 유무</legend><div class="allergy-options">'+
+        Object.entries(allergyLabels).reverse().map(([value,label]) =>
+          '<label class="check"><input type="radio" name="allergy_status" value="'+value+'"'+
+          (p.allergy_status===value?' checked':'')+'>'+label+'</label>').join('')+'</div></fieldset>'+
+        '<div data-allergy-food'+(p.allergy_status==='yes'?'':' hidden')+'>'+
+        input('알레르기 음식','allergy',p.allergy,'maxlength="80" placeholder="예: 달걀, 땅콩" '+
+          (p.allergy_status==='yes'?'required':'disabled'))+'</div>'+
+        input('제외 재료','excluded_ingredients',p.excluded_ingredients,'maxlength="80" placeholder="예: 고수, 고기 (쉼표로 구분)"')+
+        '<label class="check"><input type="checkbox" name="shared"'+(p.shared?' checked':'')+
+        '>가족 공동 요리에 내 제외 조건 적용 허용</label>'+
+        actions(submit('변경 내용 확인'),button('마이페이지로 돌아가기','account','quiet'))));
+    }
+
+    function showReview(data) {
+      // 기존 저장 API는 전체 프로필을 받으므로 다른 영역의 값은 보존합니다.
+      draft = {...profile, ...data};
+      if (editSection === 'diet') {
+        draft.shared = 'shared' in data;
+        draft.allergy_status = data.allergy_status || null;
+        draft.excluded_ingredients = data.excluded_ingredients?.trim() || null;
+        draft.allergy = draft.allergy_status === 'yes' ? data.allergy?.trim() || null :
+          draft.allergy_status === 'no' ? null : profile.allergy;
+      } else {
+        draft.birth = data.birth?.trim() || null;
+        draft.name = data.name.trim();
+        draft.email = data.email.trim().toLowerCase();
+      }
+      const display = (key,value) => key==='allergy_status' ? (allergyLabels[value] || '미설정') :
+        typeof value === 'boolean' ? (value?'허용':'허용 안 함') : (value ?? '미입력');
+      const sectionFields = editSection === 'personal' ? ['name','email','birth'] :
+        ['diet','allergy_status','allergy','excluded_ingredients','shared'];
+      const changes = Object.entries(profileFields).filter(([key]) => sectionFields.includes(key) && String(draft[key])!==String(profile[key]))
+        .map(([key,label]) => [label, display(key,profile[key])+' → '+display(key,draft[key])]);
+      show('마이페이지 › '+(editSection === 'personal' ? '개인정보 수정' : '식단 수정'),'변경 내용 확인',
+        box(changes.length?values(changes):'<p>변경된 내용이 없어요.</p>')+
+        actions(button('확인하고 저장','save','primary'),button('다시 수정','edit','quiet')));
+    }
+
+    async function showMembers() {
+      const {sent,received} = await request('/profile/members');
+      const memberRow = (member, label) => '<div class="split"><strong>'+escape(member.name)+
+        '</strong>'+button(label,'member','quiet',member.id)+'</div>';
+      const pending = sent.filter(item => item.status === 'pending');
+      const joined = received.filter(item => item.status === 'accepted');
+      const incoming = received.some(item => item.status === 'pending');
+      show('마이페이지 › 냉장고 구성원','냉장고 구성원',
+        box('<div class="split"><h2>내 냉장고 구성원</h2>'+button('사용자 초대','invite','primary')+'</div>'+
+        values([[profile.name+' (나)','소유자']])+sent.filter(item=>item.status==='accepted').map(item=>memberRow(item,'구성원 프로필')).join(''))+
+        (pending.length?box('<h2>초대 대기 중</h2>'+pending.map(item=>'<div class="split"><strong>'+
+          escape(item.name)+'</strong>'+button('초대 취소','cancel','quiet',item.id)+'</div>').join('')):'')+
+        (joined.length?box('<h2>함께 쓰는 냉장고</h2>'+joined.map(item=>memberRow(item,'소유자 프로필')).join('')):'')+
+        actions(incoming?button('받은 초대','inbox'):'',button('마이페이지','account','quiet')));
+    }
+
+    async function showInbox() {
+      const {received} = await request('/profile/members');
+      const incoming = received.filter(item => item.status === 'pending');
+      show('마이페이지 › 받은 초대','받은 냉장고 초대',
+        (incoming.length?incoming.map(item=>box('<p>'+escape(item.name)+'님이 냉장고에 초대했어요.</p>'+
+          actions(button('초대 수락','accept','primary',item.id),button('거절','decline','quiet',item.id)))).join(''):
+          box('<p>받은 초대가 없어요.</p>'))+actions(button('마이페이지','account','quiet')));
+    }
+
+    function showInvite() {
+      show('마이페이지 › 냉장고 구성원','냉장고 사용자 초대',
+        form('lookup',input('상대방 가입 이메일','email','','required type="email" maxlength="254" autocomplete="off"')+
+          actions(submit('사용자 확인'),button('취소','members','quiet'))));
+    }
+
+    async function showCandidate(data) {
+      candidate = {...await request('/profile/invitations/lookup','POST',data),email:data.email};
+      show('냉장고 구성원 › 사용자 초대','이 사용자를 초대할까요?',
+        box(values([['닉네임',candidate.name]]))+
+        actions(button('초대 보내기','send','primary'),button('다시 입력','invite','quiet')));
+    }
+
+    async function showMember(id) {
+      const person = await request('/profile/members/'+encodeURIComponent(id));
+      show('냉장고 구성원 › 구성원 프로필','구성원 프로필',
+        box(values([['닉네임',person.name],['역할',person.role]]))+
+        actions(button('구성원 목록으로 돌아가기','members','quiet')));
+    }
+
+    async function updateInvite(id, action) {
+      await request('/profile/invitations/'+encodeURIComponent(id)+'/'+action,'POST');
+      feedback.textContent = {accept:'냉장고 구성원이 추가됐어요.',decline:'초대를 거절했어요.',cancel:'초대를 취소했어요.'}[action];
+      await (action==='decline' ? showInbox() : showMembers());
+    }
+
+    async function run(callback, control) {
+      if (busy) return;
+      busy = true;
+      if (control) control.disabled = true;
+      feedback.textContent = '';
+      try {
+        await callback();
+      } catch (error) {
+        if (error.status === 401 && profile) {
+          profile = null;
+          draft = null;
+          showAuth();
+        }
+        feedback.textContent = error.status ? error.message : '연결을 확인한 뒤 다시 시도해 주세요.';
+      } finally {
+        if (control) {
+          const signup = control.form?.dataset.action === 'signup' && control.type === 'submit';
+          control.disabled = signup && control.form.dataset.checkedNickname !== control.form.elements.namedItem('name').value;
+        }
+        busy = false;
+      }
+    }
+
+    const clickHandlers = {
+      account: () => {draft = null; return profile ? showProfile() : showAuth();},
+      login: () => showAuth(),
+      'signup-result-login': email => showAuth(false,email),
+      'confirmed-login': () => location.assign('/api/profile/screen?view=login'),
+      signup: () => showAuth(true),
+      'check-nickname': checkNickname,
+      'find-email': showEmailLookup,
+      'request-recovery': showRecoveryRequest,
+      withdraw: showWithdrawal,
+      edit: showEdit,
+      'edit-personal': () => {draft = null; editSection = 'personal'; showEdit();},
+      'edit-diet': () => {draft = null; editSection = 'diet'; showEdit();},
+      members: showMembers,
+      inbox: showInbox,
+      invite: showInvite,
+      member: showMember,
+      save: async () => {
+        const saved = await request('/profile/me','PUT',draft);
+        draft = null;
+        feedback.textContent = saved.email_change_pending ?
+          '내 정보를 저장했어요. 이메일 변경은 확인 메일을 완료한 뒤 적용됩니다.' : '내 정보를 저장했어요.';
+        await showProfile();
+      },
+      send: async () => {
+        await request('/profile/invitations','POST',{email:candidate.email});
+        candidate = null;
+        feedback.textContent = '초대를 보냈어요.';
+        await showMembers();
+      },
+      logout: async () => {
+        await request('/auth/logout','POST');
+        profile = null;
+        draft = null;
+        candidate = null;
+        showAuth();
+      }
+    };
+
+    for (const action of ['accept','decline','cancel']) {
+      clickHandlers[action] = id => updateInvite(id,action);
+    }
+    document.addEventListener('click',event => {
+      const control = event.target.closest('button[data-action]');
+      if (control) run(() => clickHandlers[control.dataset.action](control.dataset.key),control);
+    });
+
+    page.addEventListener('input',event => {
+      const field = event.target;
+      if (field.name === 'name' && field.form?.dataset.action === 'signup') {
+        showNicknameResult(field.form,null);
+      }
+    });
+
+    page.addEventListener('change',event => {
+      if (event.target.name !== 'allergy_status') return;
+      const wrapper = page.querySelector('[data-allergy-food]');
+      const food = wrapper.querySelector('input');
+      const enabled = event.target.value === 'yes';
+      wrapper.hidden = !enabled;
+      food.required = enabled;
+      food.disabled = !enabled;
+    });
+
+    page.addEventListener('submit',event => {
+      event.preventDefault();
+      const formElement = event.target;
+      const data = Object.fromEntries(new FormData(formElement));
+      const action = formElement.dataset.action;
+      run(async () => {
+        switch (action) {
+          case 'edit':
+            if (editSection === 'personal' && !data.name.trim()) throw Object.assign(new Error('닉네임을 입력해 주세요.'),{status:422});
+            if (data.allergy_status === 'yes' && !data.allergy.trim()) {
+              throw Object.assign(new Error('알레르기가 있는 음식을 입력해 주세요.'),{status:422});
+            }
+            showReview(data);
+            break;
+          case 'lookup':
+            await showCandidate(data);
+            break;
+          case 'request-recovery':
+            await request('/auth/recovery/request','POST',data);
+            show('로그인 › 비밀번호 재설정','메일함을 확인해 주세요',
+              box('<p>해당 이메일로 가입한 계정이 있으면 재설정 링크를 보내드려요.</p>'+
+                '<p class="hint">메일을 받으면 요청할 때 사용한 브라우저에서 링크를 열어 주세요.</p>'+
+                actions(button('로그인으로 돌아가기','confirmed-login','quiet'))));
+            break;
+          case 'complete-recovery':
+            await request('/auth/recovery/complete','POST',data);
+            profile = null;
+            show('로그인 › 비밀번호 재설정','비밀번호를 바꿨어요',
+              box('<p>새 비밀번호로 다시 로그인해 주세요.</p>'+
+                actions(button('로그인으로 이동','confirmed-login','primary'))));
+            break;
+          case 'withdraw':
+            await request('/auth/withdraw','POST',data);
+            profile = null;
+            draft = null;
+            candidate = null;
+            showAuth();
+            feedback.textContent = '회원탈퇴가 완료됐어요.';
+            break;
+          case 'signup':
+            if (formElement.dataset.checkedNickname !== data.name) {
+              showNicknameResult(formElement,null,'닉네임 중복 확인을 해 주세요.');
+              break;
+            }
+            try {
+              const result = await request('/auth/signup','POST',data);
+              if (!result.email_confirmation_required) {
+                await request('/auth/logout','POST');
+                throw Object.assign(new Error('가입 이메일 인증 설정을 확인해 주세요.'),{status:503});
+              }
+            } catch (error) {
+              if (error.status === 409 && error.message === '이미 사용 중인 닉네임이에요.') {
+                showNicknameResult(formElement,false,error.message);
+                break;
+              }
+              throw error;
+            }
+            showSignupResult(data.email.trim());
+            break;
+          case 'login':
+            await request('/auth/login','POST',data);
+            // 장보기 등에서 로그인하러 왔으면 같은 사이트의 해당 화면으로 돌아갑니다.
+            const next = new URLSearchParams(location.search).get('next') || '';
+            if (next.startsWith('/') && !next.startsWith('//') && !next.includes('\\')) {
+              location.href = next;
+              break;
+            }
+            const currentUrl = new URL(location.href);
+            if (currentUrl.searchParams.get('view') === 'login') {
+              currentUrl.searchParams.delete('view');
+              history.replaceState(null,'',currentUrl);
+            }
+            await showProfile();
+            break;
+        }
+      },event.submitter);
+    });
+
+    run(async () => {
+      if (location.pathname === '/auth/confirmed') return handleConfirmationLink();
+      if (location.pathname === '/auth/reset-password') return handleRecoveryLink();
+      // 인증 메일 링크로 돌아오면 주소창의 토큰을 지우고 로그인 안내를 보여 준다.
+      const authReturn = new URLSearchParams(location.hash.slice(1));
+      const verifiedEmail = authReturn.has('access_token');
+      const verifyError = authReturn.get('error_description');
+      const emailChanged = authReturn.get('type') === 'email_change';
+      const halfConfirmed = authReturn.has('message');  // 이메일 변경: 두 메일 중 하나만 확인됨
+      if (verifiedEmail || verifyError || halfConfirmed) history.replaceState(null, '', location.pathname + location.search);
+
+      if (new URLSearchParams(location.search).get('view') === 'login') return showAuth();
+      try {
+        await showProfile();
+      } catch (error) {
+        if (error.status !== 401) throw error;
+        showAuth();
+      }
+      if (emailChanged) feedback.textContent = '이메일 변경이 끝났어요. 다음부터 새 이메일로 로그인해 주세요.';
+      else if (verifiedEmail) feedback.textContent = '이메일 인증이 끝났어요. 로그인해 주세요.';
+      else if (halfConfirmed) feedback.textContent = '확인됐어요. 다른 이메일로 온 확인 링크도 눌러 주세요.';
+      else if (verifyError) feedback.textContent = '인증 링크가 만료되었거나 이미 사용되었어요. 다시 로그인하거나 가입해 주세요.';
+    });
+  </script>
+</body>
+</html>

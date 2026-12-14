@@ -1,0 +1,19 @@
+{
+  "finished_at": "2026-12-08T21:31:06.615122+09:00",
+  "mode": "ingredients_only",
+  "source": "Supabase recipes.ingredients_raw",
+  "source_recipes": 1156,
+  "saved_ingredient_rows": 13122,
+  "storage_failures": 0,
+  "review_items": 5,
+  "recipes_requiring_review": 5,
+  "inactive_ingredient_rows": 0,
+  "api_calls": 0,
+  "embedding_calls": 0,
+  "csv": {
+    "created_at": "2026-12-08T21:31:06.612182+09:00",
+    "csv_rows": 13127,
+    "review_rows": 5,
+    "review_recipes": 5
+  }
+}

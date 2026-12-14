@@ -1,0 +1,143 @@
+{
+  "checked_at": "2026-12-09T15:25:30.754367+09:00",
+  "passed": 31,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "한 기록에 메모 여러 개",
+      "passed": true
+    },
+    {
+      "check": "메모 추가 재고 이력 불변",
+      "passed": true
+    },
+    {
+      "check": "메모 추가 벡터 상태·버전 불변",
+      "passed": true
+    },
+    {
+      "check": "보관방법 변경 새 ID",
+      "passed": true
+    },
+    {
+      "check": "보관방법 변경 잔액 유지",
+      "passed": true
+    },
+    {
+      "check": "보관방법 변경 벡터 버전 유지",
+      "passed": true
+    },
+    {
+      "check": "최신 기록 냉동보관",
+      "passed": true
+    },
+    {
+      "check": "최신 ID만 조회하면 과거 메모 안 나옴",
+      "passed": true
+    },
+    {
+      "check": "lot 기준 과거 메모 모두 유지",
+      "passed": true
+    },
+    {
+      "check": "우유에는 대파 메모 없음",
+      "passed": true
+    },
+    {
+      "check": "새 대파 묶음 메모 분리",
+      "passed": true
+    },
+    {
+      "check": "실제 제공 조회SQL 과거·최신 메모 통합",
+      "passed": true
+    },
+    {
+      "check": "실제 제공 조회SQL 타 재료 메모 분리",
+      "passed": true
+    },
+    {
+      "check": "잘못된 보관방법 거부",
+      "passed": true
+    },
+    {
+      "check": "보관방법 NULL 거부",
+      "passed": true
+    },
+    {
+      "check": "실온보관 허용",
+      "passed": true
+    },
+    {
+      "check": "빈 메모 거부",
+      "passed": true
+    },
+    {
+      "check": "NULL 메모 거부",
+      "passed": true
+    },
+    {
+      "check": "메모 500자 허용",
+      "passed": true
+    },
+    {
+      "check": "메모 501자 거부",
+      "passed": true
+    },
+    {
+      "check": "재료와 냉장고 불일치 FK 거부",
+      "passed": true
+    },
+    {
+      "check": "존재하지 않는 재료 메모 거부",
+      "passed": true
+    },
+    {
+      "check": "메모 수정 시각 자동 갱신",
+      "passed": true
+    },
+    {
+      "check": "앱 호환 메모 저장 재고 이력 불변",
+      "passed": true
+    },
+    {
+      "check": "앱 호환 메모 새 테이블 적재",
+      "passed": true
+    },
+    {
+      "check": "앱 호환 보관 변경 기존 메모 표시",
+      "passed": true
+    },
+    {
+      "check": "앱 호환 보관 변경 벡터 버전 유지",
+      "passed": true
+    },
+    {
+      "check": "재고 과거 이력 수정 차단",
+      "passed": true
+    },
+    {
+      "check": "재고에서 notes 제거",
+      "passed": true
+    },
+    {
+      "check": "메모 테이블 RLS 활성",
+      "passed": true
+    },
+    {
+      "check": "검증용 재고·메모 롤백",
+      "passed": true
+    }
+  ],
+  "final_counts": {
+    "profiles": 2,
+    "fridges": 1,
+    "fridge_members": 1,
+    "fridge_ingredients": 0,
+    "fridge_ingredients_notes": 0,
+    "recipes": 1156,
+    "recipe_ingredients": 13122,
+    "recipe_steps": 6717,
+    "recipe_embeddings": 1156
+  },
+  "openai_api_calls": 0
+}

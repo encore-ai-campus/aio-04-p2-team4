@@ -1,0 +1,5 @@
+{
+  "anon_sees_demo_profile": 0,
+  "authenticated_sees_demo_profile_before_auth_policies": 0,
+  "all_private_test_rows_hidden": true
+}

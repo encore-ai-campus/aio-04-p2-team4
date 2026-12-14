@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>영수증 확인 · 에이밀</title>
+  <script src="/aimeal/shared/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/api/receipt/page/receipt.css?v=receipt-store-name-1">
+  <link rel="stylesheet" href="/aimeal/shared/app-shell.css?v=9">
+  <link rel="stylesheet" href="/aimeal/shared/notifications.css?v=2">
+  <script src="/aimeal/shared/menu.js?v=4" defer></script>
+  <script src="/aimeal/shared/app-shell.js?v=9" defer></script>
+  <script src="/aimeal/shared/notifications.js?v=1" defer></script>
+  <script src="/aimeal/shared/standalone-notifications.js?v=5" defer></script>
+</head>
+<body>
+<header class="aimeal-header" data-app-header="receipt"></header>
+
+<main class="page app-view">
+  <h1 class="aimeal-page-title">
+    <svg class="title-icon" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M7 2h18a2 2 0 0 1 2 2v26l-3.7-2.6L19.7 30 16 27.4 12.3 30l-3.6-2.6L5 30V4a2 2 0 0 1 2-2Zm4 7a1.3 1.3 0 0 0 0 2.6h10A1.3 1.3 0 0 0 21 9Zm0 6a1.3 1.3 0 0 0 0 2.6h10a1.3 1.3 0 0 0 0-2.6Z"/></svg>
+    <span id="page-title-text">영수증 확인</span>
+  </h1>
+
+  <p class="empty" id="loading" role="status" hidden>영수증을 불러오는 중이에요</p>
+
+  <!-- 시작: 사진 올리기 / 직접 입력 / 데모 -->
+  <section id="start" hidden>
+    <div class="card start-card">
+      <label class="upload" for="file">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+        <strong>영수증 사진 올리기</strong>
+        <span>JPG·PNG·WEBP, 8MB 이하</span>
+      </label>
+      <input id="file" type="file" accept="image/jpeg,image/png,image/webp" class="sr-only">
+      <p class="note" id="start-msg" role="status"></p>
+      <div class="start-actions">
+        <button type="button" class="secondary" id="start-manual">직접 입력하기</button>
+        <button type="button" class="ghost" id="start-demo">데모 영수증 보기</button>
+      </div>
+      <p class="fine" id="llm-note" hidden>상품을 찾으려고 영수증에서 읽은 글자를 외부 AI 서비스로 보내요. 사진은 보내지 않고 전화·주소·카드 줄은 빼지만, 글자를 잘못 읽으면 남을 수 있으니 개인정보는 가리고 찍어 주세요.</p>
+      <p class="fine">사진은 에이밀에만 저장돼요. 인식 결과는 바로 저장되지 않고, 아래 확인 화면에서 고친 뒤 확정해야 구매 기록·가계부에 반영돼요.</p>
+    </div>
+    <h2 class="section-title">최근 영수증</h2>
+    <div id="recent"><p class="empty">불러오는 중이에요</p></div>
+  </section>
+
+  <!-- 확인 화면 -->
+  <section id="review" hidden>
+    <a class="back" href="/api/receipt/page">닫기 ×</a>
+    <div id="banners"></div>
+    <div id="header-card"></div>
+    <div class="review-products-head"><h2>구매한 상품</h2><span>일치하는 장보기 항목은 자동으로 연결돼요</span></div>
+    <div id="lines"></div>
+    <div id="footer"></div>
+  </section>
+</main>
+
+<!-- 확정 후: 냉장고에 넣을까요? (구매 기록과 별도 단계) -->
+<div class="fr-backdrop" id="fridge-sheet" hidden>
+  <section class="fr-sheet" role="dialog" aria-modal="true" aria-labelledby="fr-title">
+    <div class="fr-top">
+      <div class="fr-logo"><img data-theme-logo="/aimeal/assets/aimeal_logo" src="/aimeal/assets/aimeal_logo.svg" width="680" height="216" alt="에이밀"></div>
+      <button type="button" class="fr-close" id="fr-close">닫기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <h2 class="fr-title" id="fr-title" tabindex="-1">냉장고에 넣을까요?</h2>
+    <p class="fr-sub" id="fr-sub"></p>
+    <div class="fr-head"><h3>냉장고에 넣을 상품</h3><span>구매 기록 저장됨</span></div>
+    <div id="fr-list"></div>
+    <p class="fr-foot">바로 먹었거나 선물한 상품은 체크를 끄세요. 구매 기록에는 그대로 남습니다.</p>
+    <p class="fr-error" id="fr-error" role="alert" hidden></p>
+    <button type="button" class="fr-go" id="fr-go">선택한 상품 냉장고에 넣기</button>
+    <button type="button" class="fr-later" id="fr-later">나중에 결정하기</button>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/api/receipt/page/receipt.js?v=shopping-auto-link-3"></script>
+</body>
+</html>

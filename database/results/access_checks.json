@@ -1,0 +1,18 @@
+{
+  "recipes": {
+    "http_status": 200,
+    "visible_rows": 1
+  },
+  "profiles": {
+    "http_status": 200,
+    "visible_rows": 0
+  },
+  "fridge_ingredients": {
+    "http_status": 200,
+    "visible_rows": 0
+  },
+  "user_ingredient_preferences_embeddings": {
+    "http_status": 200,
+    "visible_rows": 0
+  }
+}

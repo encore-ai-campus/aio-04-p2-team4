@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>장보기 · 에이밀</title>
+  <script src="/aimeal/shared/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/api/shopping/page/shopping.css?v=mobile-toolbar-1">
+  <link rel="stylesheet" href="/aimeal/shared/app-shell.css?v=9">
+  <link rel="stylesheet" href="/aimeal/shared/notifications.css?v=2">
+  <script src="/aimeal/shared/menu.js?v=4" defer></script>
+  <script src="/aimeal/shared/app-shell.js?v=10" defer></script>
+  <script src="/aimeal/shared/notifications.js?v=1" defer></script>
+  <script src="/aimeal/shared/standalone-notifications.js?v=5" defer></script>
+</head>
+<body>
+<header class="aimeal-header" data-app-header="shopping"></header>
+
+<main class="page app-view shopping-page">
+  <h1 class="aimeal-page-title" id="page-title">
+    <svg class="cart-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 4h4.5c.7 0 1.3.5 1.5 1.2L8.6 8H29c.7 0 1.2.7 1 1.4l-3.2 10.2c-.2.8-.9 1.4-1.8 1.4H10.7c-.9 0-1.6-.6-1.8-1.4L5.3 7H2a1.5 1.5 0 0 1 0-3Z" fill="currentColor"/><circle cx="12.5" cy="26" r="2.5" fill="currentColor"/><circle cx="24" cy="26" r="2.5" fill="currentColor"/></svg>
+    <span id="page-title-text">장보기</span>
+  </h1>
+
+  <div class="shopping-toolbar">
+    <div class="shopping-toolbar-start">
+      <button class="shopping-toolbar-button" id="view-link" type="button">
+        <svg id="view-history-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5 3h14a1 1 0 0 1 1 1v17l-4-2-4 2-4-2-4 2V4a1 1 0 0 1 1-1Zm3 5v2h8V8H8Zm0 4v2h8v-2H8Z"/></svg>
+        <svg id="view-shopping-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" hidden><path d="M2 4h4.5c.7 0 1.3.5 1.5 1.2L8.6 8H29c.7 0 1.2.7 1 1.4l-3.2 10.2c-.2.8-.9 1.4-1.8 1.4H10.7c-.9 0-1.6-.6-1.8-1.4L5.3 7H2a1.5 1.5 0 0 1 0-3Z"/><circle cx="12.5" cy="26" r="2.5"/><circle cx="24" cy="26" r="2.5"/></svg>
+        <span id="view-link-text">구매 기록</span>
+      </button>
+      <button class="shopping-toolbar-button" id="open-auto-settings" type="button">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="m10 2-.7 2.4L7 5.7l-2.5-.6L2.4 8.8l1.8 1.9v2.6l-1.8 1.9 2.1 3.7 2.5-.6 2.3 1.3.7 2.4h4l.7-2.4 2.3-1.3 2.5.6 2.1-3.7-1.8-1.9v-2.6l1.8-1.9-2.1-3.7-2.5.6-2.3-1.3L14 2h-4Zm2 6.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/></svg>
+        자동 추가 설정
+      </button>
+    </div>
+    <div class="shopping-toolbar-end" id="shopping-list-tools">
+      <button class="primary shopping-toolbar-button" id="select-items" type="button" aria-pressed="false" aria-controls="buy-groups">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M6 3h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Zm10.7 6.7-1.4-1.4-4.5 4.5-2.1-2.1-1.4 1.4 3.5 3.5 5.9-5.9Z"/></svg>
+        선택하기
+      </button>
+      <button class="primary shopping-toolbar-button" id="open-add" type="button">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7Z"/></svg>
+        품목 직접 추가
+      </button>
+    </div>
+  </div>
+
+  <div class="layout">
+    <div class="content">
+      <section id="panel-buy" aria-label="살 것">
+        <div id="buy-groups" class="groups"></div>
+        <section id="hold-section" class="hold-section" hidden>
+          <h2 class="group-title muted">보류 <span id="hold-count"></span></h2>
+          <div id="hold-list" class="hold-list"></div>
+        </section>
+      </section>
+
+      <section id="panel-history" aria-label="구매 기록" hidden>
+        <div class="month-nav">
+          <button type="button" class="icon-btn small" id="prev-month" aria-label="이전 달">‹</button>
+          <span id="month-label"></span>
+          <button type="button" class="icon-btn small" id="next-month" aria-label="다음 달">›</button>
+        </div>
+        <p class="summary-bar" id="history-summary"></p>
+        <div id="history-groups"></div>
+        <p class="fine">에이밀에 직접 기록한 구매 내역입니다. 쇼핑몰 주문 내역과 연결되어 있지 않습니다.</p>
+      </section>
+    </div>
+
+  </div>
+</main>
+
+<div class="batch-bar" id="batch-bar" hidden>
+  <span id="batch-count" role="status">0개 체크함</span>
+  <div class="batch-actions">
+    <button type="button" class="primary" id="batch-purchase">구매기록으로 이동</button>
+    <button type="button" class="secondary" id="batch-delete" aria-haspopup="dialog">선택 품목삭제</button>
+  </div>
+</div>
+
+<!-- 말로 기록 (숨겼다가 꺼내기) -->
+<div class="composer" id="composer">
+  <button type="button" class="mic" id="composer-mic" aria-label="음성으로 말하기">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+  </button>
+  <button type="button" class="composer-open" id="composer-open" aria-controls="chat-sheet" aria-expanded="false">
+    <span>말하거나 입력하기</span>
+  </button>
+  <span class="badge" id="pending-badge" hidden>확인 대기</span>
+  <button type="button" class="recommend-trigger" id="open-recommend" aria-controls="recommend-sheet">✧ AI 추천</button>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<!-- 대화 시트 -->
+<section class="sheet chat-sheet" id="chat-sheet" role="dialog" aria-modal="true" aria-labelledby="chat-title" hidden>
+  <header class="sheet-head">
+    <h2 id="chat-title">말로 기록하기</h2>
+    <button type="button" class="secondary" data-close>닫기</button>
+  </header>
+  <div class="chat-log" id="chat-log" aria-live="polite"></div>
+  <div class="examples" id="chat-examples"></div>
+  <form class="chat-form" id="chat-form">
+    <button type="button" class="mic small" id="chat-mic" aria-label="음성으로 말하기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+    </button>
+    <label class="sr-only" for="chat-input">장보기 문장</label>
+    <input id="chat-input" maxlength="200" autocomplete="off" placeholder="예) 쿠팡에서 우유 2팩 샀어">
+    <button class="primary" type="submit">보내기</button>
+  </form>
+</section>
+
+<!-- 품목을 누르면: 살 수량만 간단히 바꾸기 -->
+<section class="sheet" id="qty-sheet" role="dialog" aria-modal="true" aria-labelledby="qty-title" hidden>
+  <header class="sheet-head">
+    <div><h2 id="qty-title"></h2><p class="sheet-sub" id="qty-site"></p></div>
+  </header>
+  <form class="sheet-body" id="qty-form" novalidate>
+    <div class="qty-row">
+      <label for="qty-input">살 수량</label>
+      <div class="qty-stepper">
+        <button type="button" id="qty-minus" aria-label="1 줄이기">−</button>
+        <span><input id="qty-input" type="number" inputmode="decimal" min="0.01" step="any" required><b id="qty-unit"></b></span>
+        <button type="button" id="qty-plus" aria-label="1 늘리기">+</button>
+      </div>
+    </div>
+    <p class="form-msg" id="qty-msg" role="status"></p>
+    <div class="sheet-actions">
+      <button type="button" class="secondary" data-close>취소</button>
+      <button type="submit" class="primary">수량 저장</button>
+    </div>
+    <button type="button" class="qty-more" id="qty-more">장바구니·보류·수정 더 보기</button>
+  </form>
+</section>
+
+<section class="sheet" id="delete-sheet" role="dialog" aria-modal="true" aria-labelledby="delete-title" aria-describedby="delete-note" hidden>
+  <header class="sheet-head"><h2 id="delete-title"></h2></header>
+  <div class="sheet-body" id="delete-body"></div>
+</section>
+
+<!-- 자동 추가: 빼기 / 설정 -->
+<section class="sheet" id="auto-sheet" role="dialog" aria-modal="true" aria-labelledby="auto-title" hidden>
+  <header class="sheet-head">
+    <h2 id="auto-title"></h2>
+    <button type="button" class="secondary" data-close>닫기</button>
+  </header>
+  <div class="sheet-body" id="auto-body"></div>
+</section>
+
+<!-- AI 추천 -->
+<section class="sheet" id="recommend-sheet" role="dialog" aria-modal="true" aria-labelledby="recommend-title" hidden>
+  <header class="sheet-head">
+    <h2 id="recommend-title">AI 추천</h2>
+    <button type="button" class="secondary" data-close>닫기</button>
+  </header>
+  <div class="sheet-body">
+    <p class="note">최근 3개월 구매 기록과 냉장고 재고를 보고, 없거나 얼마 안 남았거나 소비기한이 임박한 재료를 제안해요. 목록 추가는 직접 선택할 때만 이루어집니다.</p>
+    <div id="recommend-list" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 품목 상세 -->
+<section class="sheet" id="item-sheet" role="dialog" aria-modal="true" aria-labelledby="item-title" hidden>
+  <header class="sheet-head">
+    <div><h2 id="item-title"></h2><p class="sheet-sub" id="item-site"></p></div>
+    <button type="button" class="secondary" data-close>닫기</button>
+  </header>
+  <div class="sheet-body" id="item-body"></div>
+</section>
+
+<!-- 구매 기록 상세 -->
+<section class="sheet" id="record-sheet" role="dialog" aria-modal="true" aria-labelledby="record-title" hidden>
+  <header class="sheet-head">
+    <div><h2 id="record-title"></h2><p class="sheet-sub" id="record-sub"></p></div>
+    <button type="button" class="secondary" data-close>닫기</button>
+  </header>
+  <div class="sheet-body" id="record-body"></div>
+</section>
+
+<!-- 품목 추가 -->
+
+<section class="sheet" id="add-sheet" role="dialog" aria-modal="true" aria-labelledby="add-title" hidden>
+  <header class="sheet-head"><h2 id="add-title">품목 추가</h2></header>
+  <form class="sheet-body form-grid" id="add-form">
+    <label class="span-2">품목<input name="name" required maxlength="50" placeholder="예) 두부"></label>
+    <label>계획 수량<input name="planned_qty" type="number" min="0.01" step="any" required value="1"></label>
+    <label>단위<input name="unit" maxlength="10" placeholder="개"></label>
+    <p class="form-msg span-2" id="add-msg" role="status"></p>
+    <div class="sheet-actions span-2">
+      <button type="button" class="secondary" data-close>취소</button>
+      <button type="submit" class="primary">추가</button>
+    </div>
+  </form>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>
+  <span id="toast-text"></span>
+  <button type="button" id="toast-undo" hidden>실행 취소</button>
+</div>
+
+<script src="/api/shopping/page/shopping.js?v=unified-chat-20261213-1"></script>
+<script src="/aimeal/shared/unified-chat-host.js?v=activity-chat-1"></script>
+</body>
+</html>

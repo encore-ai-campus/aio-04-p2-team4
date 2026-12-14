@@ -1,0 +1,57 @@
+/* Hallmark · v2.0.0 · theme: custom · scope: app · signature: 에이밀 wordmark and icon-led navigation */
+/* critique: one shared header and one set of icons carry navigation across the demo. */
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("./assets/PretendardVariable.woff2") format("woff2");
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --paper: #fff;
+  --ink: #26221F;
+  --clay: #E65C17;
+  --on-clay: #fff;
+  --clay-button: #C3470E;
+  --clay-deep: #a33a12;
+  --clay-hover: #B63F09;
+  --clay-wash: #fff0e7;
+  --linen: #f7f3ef;
+  --card: #fcf9f6;
+  --white: #fff;
+  --muted: #62574f;
+  --rule: #e5ded7;
+  --rule-strong: #bbaea4;
+  --menu-shadow: rgb(38 34 31 / 14%);
+  --floating-shadow: rgb(112 46 20 / 28%);
+
+  --forest: var(--ink);
+  --forest-active: var(--muted);
+  --scrim: var(--menu-shadow);
+  --font: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #181512;
+  --ink: #f7efe7;
+  --clay-deep: #ffa172;
+  --clay-wash: #44271a;
+  --linen: #29221d;
+  --card: #24201b;
+  --white: #211b17;
+  --muted: #c5b6ab;
+  --rule: #40362f;
+  --rule-strong: #76665b;
+  --menu-shadow: rgb(0 0 0 / 44%);
+  --floating-shadow: rgb(0 0 0 / 58%);
+}

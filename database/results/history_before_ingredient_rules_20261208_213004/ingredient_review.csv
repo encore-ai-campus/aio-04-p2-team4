@@ -1,0 +1,512 @@
+﻿source_recipe_id,field,reason,raw_value
+385,recipe_ingredients,재료명 분리 확인 필요,2가지색 파프리카 20g
+306,recipe_ingredients,단위/규격 표기 확인 필요,두 가지 색 파프리카(각 15g씩)
+425,recipe_ingredients,재료명 분리 확인 필요,2가지색 미니파프리카 70g
+228,recipe_ingredients,재료명 분리 확인 필요,통조림 연어(1캔=130g)
+327,recipe_ingredients,재료명 분리 확인 필요; 단위/규격 표기 확인 필요,"3가지색 소면(분홍, 초록, 흰색) 각 25g씩"
+339,recipe_ingredients,괄호 밖 복수 수량 확인 필요,소스 : 레드와인 200cc. 망고 50g
+252,recipe_ingredients,재료명 분리 확인 필요,소스1 발사믹식초(5g)
+252,recipe_ingredients,재료명 분리 확인 필요,소스2 마요네즈(10g)
+252,recipe_ingredients,재료명 분리 확인 필요,소스3 유자청(10g)
+364,recipe_ingredients,단위/규격 표기 확인 필요,"두가지 묵(올방개묵, 검정깨묵) 각 25g씩"
+78,recipe_ingredients,단위/규격 표기 확인 필요,레시틴가루(0.5)
+125,recipe_ingredients,괄호 밖 복수 수량 확인 필요,표고버섯 30g(2개) 근대 10g
+317,recipe_ingredients,재료명 분리 확인 필요,2가지색 미니파프리카 40g
+317,recipe_ingredients,괄호 밖 복수 수량 확인 필요,로즈마리 1g. 마늘기름 15g
+739,recipe_ingredients,괄호 밖 복수 수량 확인 필요,떡볶이떡 40g 고추장 8g
+740,recipe_ingredients,괄호 밖 복수 수량 확인 필요,물 120g 간장 2g
+429,recipe_ingredients,재료명 분리 확인 필요,곁들이채소2 : 2가지색 미니파프리카 30g
+431,recipe_ingredients,단위/규격 표기 확인 필요,다시마 사방 10x10cm
+432,recipe_ingredients,괄호 밖 복수 수량 확인 필요,다진양파 15g 빵가루 30g
+691,recipe_ingredients,재료 원문 없음,
+692,recipe_ingredients,재료 원문 없음,
+701,recipe_ingredients,재료명 분리 확인 필요,12g
+706,recipe_ingredients,재료명 분리 확인 필요,8g
+709,recipe_ingredients,괄호 밖 복수 수량 확인 필요,대파 2.5g 다진 마늘 1.25g
+717,recipe_ingredients,괄호 밖 복수 수량 확인 필요,양파 5g 고추장 9g
+723,recipe_ingredients,괄호 밖 복수 수량 확인 필요,후춧가루 0.5g 양파 10g
+724,recipe_ingredients,재료명 분리 확인 필요,3배 식초 0.5g
+381,recipe_ingredients,재료명 분리 확인 필요,건조다시마 사방 10cm 1장
+382,recipe_ingredients,재료명 분리 확인 필요,2가지색 파프리카 100g
+3199,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,(속재료) 고구마 3~4개
+3239,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,방울토마토(6~7개=50g)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,들깻가루(3Ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,통후추(1ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,저염 된장(3Ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,다진 양파(2ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,참깨(1Ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,참기름(2Ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,다진 청고추(1ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,다진 홍고추(1ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루(2ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,다진 파(1ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,들깻가루(4Ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,사과즙(2Ts)
+3261,recipe_ingredients,단위/규격 표기 확인 필요,견과류(5Ts)
+3264,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,마늘(6~7쪽)
+3264,recipe_ingredients,단위/규격 표기 확인 필요,고추장(0.5Ts)
+3264,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.8Ts)
+3264,recipe_ingredients,단위/규격 표기 확인 필요,식초(1.5Ts)
+3264,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(10Ts)
+3264,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루(1Ts)
+3296,recipe_ingredients,단위/규격 표기 확인 필요,꿀(2Ts)
+3296,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.3Ts)
+3201,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,말린 방울토마토 4~5개
+3293,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(1Ts)
+3293,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(5Ts)
+3293,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.4Ts)
+3293,recipe_ingredients,단위/규격 표기 확인 필요,페페론치노(0.3Ts)
+3293,recipe_ingredients,단위/규격 표기 확인 필요,저염 간장(0.5Ts)
+3293,recipe_ingredients,단위/규격 표기 확인 필요,식초(2Ts)
+3293,recipe_ingredients,단위/규격 표기 확인 필요,꿀(1Ts)
+3299,recipe_ingredients,단위/규격 표기 확인 필요,크래미(2줄)
+3299,recipe_ingredients,단위/규격 표기 확인 필요,식용유(0.3ts)
+3260,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(0.7Ts)
+3260,recipe_ingredients,단위/규격 표기 확인 필요,그라나파다노 치즈(1Ts)
+3262,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,마늘(7~8쪽)
+3262,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(5ts)
+3262,recipe_ingredients,단위/규격 표기 확인 필요,바질럽드(3Ts)
+3262,recipe_ingredients,단위/규격 표기 확인 필요,바질페스토(3ts)
+3262,recipe_ingredients,단위/규격 표기 확인 필요,홀그레인 머스터드(2ts)
+3262,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(2ts)
+3244,recipe_ingredients,단위/규격 표기 확인 필요,그라나파다노치즈(1Ts)
+3244,recipe_ingredients,단위/규격 표기 확인 필요,아몬드 플레이크(2Ts)
+3244,recipe_ingredients,단위/규격 표기 확인 필요,꿀(1Ts)
+3263,recipe_ingredients,단위/규격 표기 확인 필요,다진 파슬리(0.5Ts)
+3263,recipe_ingredients,재료명 분리 확인 필요,"다시마(5×5cm, 2장)"
+3263,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(2Ts)
+3263,recipe_ingredients,단위/규격 표기 확인 필요,강황가루(2ts)
+3263,recipe_ingredients,단위/규격 표기 확인 필요,고운 고춧가루(0.5ts)
+3263,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(2ts)
+3210,recipe_ingredients,단위/규격 표기 확인 필요,청경채(1단)
+3265,recipe_ingredients,단위/규격 표기 확인 필요,대파(15cm)
+3265,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(0.5Ts)
+3265,recipe_ingredients,단위/규격 표기 확인 필요,간장(1Ts)
+3265,recipe_ingredients,단위/규격 표기 확인 필요,꿀(1Ts)
+3265,recipe_ingredients,단위/규격 표기 확인 필요,카레가루(1Ts)
+3265,recipe_ingredients,단위/규격 표기 확인 필요,고운 고춧가루(0.3Ts)
+3265,recipe_ingredients,단위/규격 표기 확인 필요,플레인 요거트(2Ts) + 꿀(1Ts)
+3282,recipe_ingredients,단위/규격 표기 확인 필요,라임청(3ts)
+3282,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(2ts)
+3282,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(0.3ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,파르메산 치즈(1Ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(0.5Ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,맛간장(2Ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,잣(1Ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(0.5ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,무가당 아보카도 마요네즈(2Ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,파르메산 치즈(1Ts)
+3266,recipe_ingredients,단위/규격 표기 확인 필요,스테이크 시즈닝(1ts)
+3278,recipe_ingredients,단위/규격 표기 확인 필요,카레가루(1Ts)
+3278,recipe_ingredients,재료명 분리 확인 필요,"다시마(5×5cm, 1장)"
+3278,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1Ts)
+3278,recipe_ingredients,단위/규격 표기 확인 필요,파슬리가루(0.3Ts)
+3278,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.3Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,새우젓(0.5Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,저염 간장(0.5Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,버섯가루(1Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,스테비아(0.3Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,찹쌀가루(2Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.3Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,훈제 파프리카파우더(1.5Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,카옌 페퍼(0.5Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,커민(0.5Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,다진 양파(1Ts)
+3267,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(0.5Ts)
+3277,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,토마토(2~3개)
+3277,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(1Ts)
+3277,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(2Ts)
+3277,recipe_ingredients,단위/규격 표기 확인 필요,쌈장(0.5Ts)
+3277,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,바질잎(3~4장)
+3470,recipe_ingredients,재료명 분리 확인 필요,로즈메리(2잎=10g)
+3572,recipe_ingredients,단위/규격 표기 확인 필요,물(15m)
+3269,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(2Ts)
+3269,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.3Ts)
+3269,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.3Ts)
+857,recipe_ingredients,재료명 분리 확인 필요,육수 50g
+3069,recipe_ingredients,재료명 분리 확인 필요,10g
+3270,recipe_ingredients,단위/규격 표기 확인 필요,가람마살라(2Ts)
+3270,recipe_ingredients,단위/규격 표기 확인 필요,코리앤더파우더(2Ts)
+3270,recipe_ingredients,단위/규격 표기 확인 필요,커민파우더(2Ts)
+3270,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(3Ts)
+3270,recipe_ingredients,단위/규격 표기 확인 필요,파프리카가루(2Ts)
+3270,recipe_ingredients,단위/규격 표기 확인 필요,소금(1ts)
+3270,recipe_ingredients,단위/규격 표기 확인 필요,버터(2Ts)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,[ 2인분 ] 팽이버섯(½봉)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.3Ts)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,저염 간장(2Ts)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,맛술(0.3Ts)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,꿀(1Ts)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(1Ts)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,다진 쪽파(1Ts)
+3273,recipe_ingredients,단위/규격 표기 확인 필요,다진 청양고추(0.5Ts)
+868,recipe_ingredients,재료명 분리 확인 필요,육수 10g
+3271,recipe_ingredients,단위/규격 표기 확인 필요,스테비아(0.3Ts)
+3271,recipe_ingredients,단위/규격 표기 확인 필요,식초(1Ts)
+3271,recipe_ingredients,단위/규격 표기 확인 필요,간장(0.5Ts)
+3271,recipe_ingredients,단위/규격 표기 확인 필요,스리라차소스(1Ts)
+3271,recipe_ingredients,단위/규격 표기 확인 필요,매실청(0.5Ts)
+3271,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1.5Ts)
+3271,recipe_ingredients,단위/규격 표기 확인 필요,참깨(0.5Ts)
+3276,recipe_ingredients,재료명 분리 확인 필요,통조림 홀토마토(2캔=822g)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.5Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.3Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(5Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,강황(1Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,코리앤더가루(0.5Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,커민(1Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,레드크러쉬드 페퍼(1Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,바질가루(0.5Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,오레가노가루(1Ts)
+3276,recipe_ingredients,단위/규격 표기 확인 필요,버터(2Ts)
+3280,recipe_ingredients,단위/규격 표기 확인 필요,감자전분(2Ts)
+3280,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(1ts)
+3280,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(2Ts)
+3280,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(2ts)
+3280,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1Ts)
+3280,recipe_ingredients,단위/규격 표기 확인 필요,올리고당(1Ts)
+3280,recipe_ingredients,단위/규격 표기 확인 필요,파슬리가루(1ts)
+880,recipe_ingredients,괄호 밖 복수 수량 확인 필요,당근 10g [소스소개] 고추장 1g
+881,recipe_ingredients,단위/규격 표기 확인 필요,배즙 37.5
+881,recipe_ingredients,재료명 분리 확인 필요,흰후춧가루 0.1g레몬즙 5g
+3272,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(1Ts)
+3272,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(3.5Ts)
+3272,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(7Ts)
+907,recipe_ingredients,단위/규격 표기 확인 필요,양파 15
+909,recipe_ingredients,재료명 분리 확인 필요,마늘다진것 1g[소스1]간장 1g
+3274,recipe_ingredients,단위/규격 표기 확인 필요,백후춧가루(0.3Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,식용유(8Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,참깨(0.3Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,전분(2Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,굴소스(1.5Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,올리고당(1Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(0.5Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,생강가루(0.5Ts)
+3274,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.25Ts)
+3291,recipe_ingredients,단위/규격 표기 확인 필요,스테비아(0.5Ts)
+3291,recipe_ingredients,단위/규격 표기 확인 필요,간장(0.5Ts)
+3291,recipe_ingredients,단위/규격 표기 확인 필요,참기름(1Ts)
+919,recipe_ingredients,단위/규격 표기 확인 필요,타임다진것 0.5
+925,recipe_ingredients,괄호 밖 복수 수량 확인 필요,마요네즈 5g[초대리] 식초 5g
+3275,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,월계수잎(3~5장)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,맛술(3Ts)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,설탕(1Ts)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루(1.5Ts)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,간장(1Ts)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,고추장(3Ts)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1Ts)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(1Ts)
+3275,recipe_ingredients,단위/규격 표기 확인 필요,골뱅이 국물(1Ts)
+927,recipe_ingredients,재료명 분리 확인 필요,육수 120g
+928,recipe_ingredients,괄호 밖 복수 수량 확인 필요,참기름 1g [초간장] 멸치 육수 3g
+939,recipe_ingredients,재료명 분리 확인 필요,양파 1cm 정사각형 14g
+939,recipe_ingredients,재료명 분리 확인 필요,샐러리 1cm 정사각형 7g
+939,recipe_ingredients,재료명 분리 확인 필요,당근 1cm 정사각형 7g
+941,recipe_ingredients,재료명 분리 확인 필요,육수 6g
+945,recipe_ingredients,괄호 밖 복수 수량 확인 필요,전분 5g 양념 마늘다진것 2g
+3279,recipe_ingredients,단위/규격 표기 확인 필요,팽이버섯(1봉)
+3279,recipe_ingredients,단위/규격 표기 확인 필요,전분(0.7Ts)
+3279,recipe_ingredients,단위/규격 표기 확인 필요,간장(0.5Ts)
+3279,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.3ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,스리라차 소스(1Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,스테비아(0.5Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,살사소스(1Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,라임즙(1Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,무가당 플레인 요거트(2Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,마요네즈(1Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,파슬리가루(0.5Ts)
+3287,recipe_ingredients,단위/규격 표기 확인 필요,라임즙(1Ts)
+956,recipe_ingredients,괄호 밖 복수 수량 확인 필요,오징어 30g [양념] 설탕 5g
+958,recipe_ingredients,괄호 밖 복수 수량 확인 필요,실파 5g[피자소스] 마늘다진것 2g
+961,recipe_ingredients,괄호 밖 복수 수량 확인 필요,라이스페이퍼 20g[새콤 달콤 소스] 양파 5g
+3281,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.4ts)
+3281,recipe_ingredients,단위/규격 표기 확인 필요,다시마가루(2Ts)
+3281,recipe_ingredients,단위/규격 표기 확인 필요,매실식초(2ts)
+3281,recipe_ingredients,단위/규격 표기 확인 필요,참기름(2Ts)
+3281,recipe_ingredients,단위/규격 표기 확인 필요,참깨(2Ts)
+969,recipe_ingredients,괄호 밖 복수 수량 확인 필요,튀김기름 10g [소스] 올ㄹ브오일 1g
+970,recipe_ingredients,괄호 밖 복수 수량 확인 필요,흰살생선 100g [흰 살생선 양념] 달걀흰자 15g
+973,recipe_ingredients,재료명 분리 확인 필요,또띠아8인치 30g
+979,recipe_ingredients,괄호 밖 복수 수량 확인 필요,돼지갈비(바비큐용) 120g [소스] 양파작게자른것 20g
+3084,recipe_ingredients,재료명 분리 확인 필요,2배 양조식초 1.5g
+3086,recipe_ingredients,괄호 밖 복수 수량 확인 필요,계란 32.5g 후추 0.1g
+3283,recipe_ingredients,단위/규격 표기 확인 필요,다진 파슬리(0.5Ts)
+3283,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(6Ts)
+3283,recipe_ingredients,단위/규격 표기 확인 필요,식초(0.6Ts)
+3283,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(1Ts)
+3290,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.2ts)
+3290,recipe_ingredients,단위/규격 표기 확인 필요,식초(0.5ts)
+3290,recipe_ingredients,단위/규격 표기 확인 필요,소금(0.3ts)
+3290,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(1Ts)
+3290,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(1Ts)
+990,recipe_ingredients,괄호 밖 복수 수량 확인 필요,실곤약 20g [산마드래싱] 산마 10g
+3223,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,멸치(7~8마리)
+3223,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(⅓Ts)
+3284,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,마늘(3~4쪽)
+3284,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.5ts)
+3284,recipe_ingredients,단위/규격 표기 확인 필요,카레가루(1Ts)
+1004,recipe_ingredients,괄호 밖 복수 수량 확인 필요,통깨 5g [시럽] 물엿 3g
+1005,recipe_ingredients,괄호 밖 복수 수량 확인 필요,설탕 10g [당근조림] 당근 20g
+1006,recipe_ingredients,괄호 밖 복수 수량 확인 필요,흰깨 2g[밥양념] 참기름 2g
+1007,recipe_ingredients,재료명 분리 확인 필요,육수 10g
+1012,recipe_ingredients,괄호 밖 복수 수량 확인 필요,토마토 25g[양념장] 간장 5g
+1013,recipe_ingredients,괄호 밖 복수 수량 확인 필요,설탕 6g[소스] 참마 25g
+1015,recipe_ingredients,재료명 분리 확인 필요,물전분 4g[간장소스]멸치육수 50g
+3224,recipe_ingredients,재료명 분리 확인 필요; 수량 범위 표기; 숫자 추정하지 않음,타임(4~5줄기)
+3285,recipe_ingredients,단위/규격 표기 확인 필요,[ 2인분 ] 대파(15cm)
+3285,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(0.5Ts)
+3285,recipe_ingredients,단위/규격 표기 확인 필요,천일염(0.5Ts)
+3285,recipe_ingredients,단위/규격 표기 확인 필요,라임즙(0.3Ts)
+745,recipe_ingredients,괄호 밖 복수 수량 확인 필요,마늘 1g 고추장 10g
+747,recipe_ingredients,괄호 밖 복수 수량 확인 필요,물 17g 황설탕 7g
+748,recipe_ingredients,단위/규격 표기 확인 필요,밥 180
+748,recipe_ingredients,단위/규격 표기 확인 필요,배추김치(줄기부분) 30
+748,recipe_ingredients,단위/규격 표기 확인 필요,양파 20
+748,recipe_ingredients,단위/규격 표기 확인 필요,생 표고버섯 40
+748,recipe_ingredients,단위/규격 표기 확인 필요,방울토마토 200
+748,recipe_ingredients,단위/규격 표기 확인 필요,올리브유 12
+748,recipe_ingredients,단위/규격 표기 확인 필요,간장 4
+748,recipe_ingredients,단위/규격 표기 확인 필요,피자치즈(모짜렐라) 30
+748,recipe_ingredients,단위/규격 표기 확인 필요,다진 실파 5
+749,recipe_ingredients,단위/규격 표기 확인 필요,굴 50
+749,recipe_ingredients,단위/규격 표기 확인 필요,누룽지 50
+749,recipe_ingredients,단위/규격 표기 확인 필요,"다시마국물(건다시마 2, 물 450)"
+749,recipe_ingredients,단위/규격 표기 확인 필요,부추 10
+749,recipe_ingredients,단위/규격 표기 확인 필요,간장 3
+749,recipe_ingredients,단위/규격 표기 확인 필요,참기름 2
+749,recipe_ingredients,단위/규격 표기 확인 필요,파래김 0.5
+750,recipe_ingredients,단위/규격 표기 확인 필요,완자: 콩비지 50
+750,recipe_ingredients,단위/규격 표기 확인 필요,다진 돼지고기(기름기 없는 부위) 25
+750,recipe_ingredients,단위/규격 표기 확인 필요,깍두기 5
+750,recipe_ingredients,단위/규격 표기 확인 필요,새우젓 2.5
+750,recipe_ingredients,단위/규격 표기 확인 필요,계란 5
+750,recipe_ingredients,단위/규격 표기 확인 필요,감자전분 10
+750,recipe_ingredients,단위/규격 표기 확인 필요,후추 0.02
+750,recipe_ingredients,단위/규격 표기 확인 필요,다진 파 4
+750,recipe_ingredients,단위/규격 표기 확인 필요,"다진 마늘 2 국물: 멸치다시마국물(물 300, 건멸치 2.5, 건다시마 2)"
+750,recipe_ingredients,단위/규격 표기 확인 필요,청경채 20
+750,recipe_ingredients,단위/규격 표기 확인 필요,어슷 썬 대파 5
+750,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 1
+750,recipe_ingredients,단위/규격 표기 확인 필요,국간장 5
+751,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 돼지등갈비 200(갈비살 70)
+751,recipe_ingredients,단위/규격 표기 확인 필요,물 500
+751,recipe_ingredients,단위/규격 표기 확인 필요,된장 2
+751,recipe_ingredients,단위/규격 표기 확인 필요,대파 10
+751,recipe_ingredients,단위/규격 표기 확인 필요,생강 3
+751,recipe_ingredients,단위/규격 표기 확인 필요,올리브유 4
+751,recipe_ingredients,단위/규격 표기 확인 필요,후추 0.02
+751,recipe_ingredients,단위/규격 표기 확인 필요,소금 0.38 김치조림: 백김치 60
+751,recipe_ingredients,단위/규격 표기 확인 필요,적포도주 40
+751,recipe_ingredients,단위/규격 표기 확인 필요,맛술 15
+751,recipe_ingredients,단위/규격 표기 확인 필요,꿀 3
+752,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 오징어 30
+752,recipe_ingredients,단위/규격 표기 확인 필요,오곡밥 30
+752,recipe_ingredients,단위/규격 표기 확인 필요,데친 취나물 10
+752,recipe_ingredients,단위/규격 표기 확인 필요,간장 3
+752,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 2.5
+752,recipe_ingredients,단위/규격 표기 확인 필요,후추 0.01
+752,recipe_ingredients,단위/규격 표기 확인 필요,참기름 1 소스: 데쳐서 다진 취나물 5
+752,recipe_ingredients,단위/규격 표기 확인 필요,청양고추 2
+752,recipe_ingredients,단위/규격 표기 확인 필요,간장 1.5
+752,recipe_ingredients,단위/규격 표기 확인 필요,참기름 1
+752,recipe_ingredients,단위/규격 표기 확인 필요,설탕 1
+752,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 1
+752,recipe_ingredients,단위/규격 표기 확인 필요,된장 0.75
+753,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 코다리 50
+753,recipe_ingredients,단위/규격 표기 확인 필요,누룽지가루 7.5
+753,recipe_ingredients,단위/규격 표기 확인 필요,콩기름 4
+753,recipe_ingredients,단위/규격 표기 확인 필요,다진 홍고추 2
+753,recipe_ingredients,단위/규격 표기 확인 필요,다진 실파 2 양념장: 간장 3
+753,recipe_ingredients,단위/규격 표기 확인 필요,설탕 1.5
+753,recipe_ingredients,단위/규격 표기 확인 필요,맛술 1.25
+753,recipe_ingredients,단위/규격 표기 확인 필요,고운 고추가루 1
+753,recipe_ingredients,단위/규격 표기 확인 필요,간 양파 5
+753,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 1
+754,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 대구살 60
+754,recipe_ingredients,단위/규격 표기 확인 필요,소금 0.3
+754,recipe_ingredients,단위/규격 표기 확인 필요,흰후추 0.02
+754,recipe_ingredients,단위/규격 표기 확인 필요,찹쌀가루 12
+754,recipe_ingredients,단위/규격 표기 확인 필요,새송이버섯 40
+754,recipe_ingredients,단위/규격 표기 확인 필요,마늘 2
+754,recipe_ingredients,단위/규격 표기 확인 필요,올리브유 6
+754,recipe_ingredients,단위/규격 표기 확인 필요,베이비채소 5 소스: 마요네즈 4
+754,recipe_ingredients,단위/규격 표기 확인 필요,와사비 갠 것1
+754,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙 2
+754,recipe_ingredients,단위/규격 표기 확인 필요,후추 0.02
+755,recipe_ingredients,단위/규격 표기 확인 필요,땅콩 10
+755,recipe_ingredients,단위/규격 표기 확인 필요,잔멸치 10
+755,recipe_ingredients,단위/규격 표기 확인 필요,맛술 2.5
+755,recipe_ingredients,단위/규격 표기 확인 필요,올리브유 2
+755,recipe_ingredients,단위/규격 표기 확인 필요,건홍고추 1
+755,recipe_ingredients,단위/규격 표기 확인 필요,참기름 1
+755,recipe_ingredients,단위/규격 표기 확인 필요,콩기름 1
+755,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 1
+755,recipe_ingredients,단위/규격 표기 확인 필요,굴소스 0.3
+755,recipe_ingredients,단위/규격 표기 확인 필요,두반장 1
+755,recipe_ingredients,단위/규격 표기 확인 필요,물엿 6
+755,recipe_ingredients,단위/규격 표기 확인 필요,통깨 0.5
+1026,recipe_ingredients,괄호 밖 복수 수량 확인 필요,전분 2g[참치양념] 마요네즈 3g
+756,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 시금치(포항초) 30
+756,recipe_ingredients,단위/규격 표기 확인 필요,적양파 10
+756,recipe_ingredients,단위/규격 표기 확인 필요,비트 10 드레싱: 발사믹식초 5
+756,recipe_ingredients,단위/규격 표기 확인 필요,올리고당 3
+756,recipe_ingredients,단위/규격 표기 확인 필요,올리브유 1
+756,recipe_ingredients,단위/규격 표기 확인 필요,소금 0.38
+757,recipe_ingredients,단위/규격 표기 확인 필요,불린 미역(혹은 물미역) 7
+757,recipe_ingredients,단위/규격 표기 확인 필요,파래(생것) 10
+757,recipe_ingredients,단위/규격 표기 확인 필요,김 1.3
+757,recipe_ingredients,단위/규격 표기 확인 필요,양파 7
+757,recipe_ingredients,단위/규격 표기 확인 필요,유자청 15
+757,recipe_ingredients,단위/규격 표기 확인 필요,물 20
+757,recipe_ingredients,단위/규격 표기 확인 필요,다진 파 4
+757,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 1
+757,recipe_ingredients,단위/규격 표기 확인 필요,감자전분 10
+757,recipe_ingredients,단위/규격 표기 확인 필요,계란 7
+757,recipe_ingredients,단위/규격 표기 확인 필요,콩기름 4
+759,recipe_ingredients,단위/규격 표기 확인 필요,호두 15
+759,recipe_ingredients,단위/규격 표기 확인 필요,올리브유 4
+759,recipe_ingredients,단위/규격 표기 확인 필요,떡볶이 떡 80
+759,recipe_ingredients,단위/규격 표기 확인 필요,올리고당 20
+759,recipe_ingredients,단위/규격 표기 확인 필요,간장 1.5
+759,recipe_ingredients,단위/규격 표기 확인 필요,검정깨(볶은 것) 0.5
+760,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 쌀 90
+760,recipe_ingredients,단위/규격 표기 확인 필요,콩나물 30
+760,recipe_ingredients,단위/규격 표기 확인 필요,삶은 죽순 40
+760,recipe_ingredients,단위/규격 표기 확인 필요,녹차 우린 물 90 양념장: 간장 4
+760,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루 0.5
+760,recipe_ingredients,단위/규격 표기 확인 필요,설탕 1
+760,recipe_ingredients,단위/규격 표기 확인 필요,깨소금 0.5
+760,recipe_ingredients,단위/규격 표기 확인 필요,다진파 2.5
+760,recipe_ingredients,단위/규격 표기 확인 필요,다진마늘 1.25
+760,recipe_ingredients,단위/규격 표기 확인 필요,청양고추 2.5
+760,recipe_ingredients,단위/규격 표기 확인 필요,홍고추 1.25
+760,recipe_ingredients,단위/규격 표기 확인 필요,맛술 3.75
+760,recipe_ingredients,단위/규격 표기 확인 필요,참기름 1
+761,recipe_ingredients,단위/규격 표기 확인 필요,비빔밥: 쌀밥 210
+761,recipe_ingredients,단위/규격 표기 확인 필요,멍게살 50
+761,recipe_ingredients,단위/규격 표기 확인 필요,부추 10
+761,recipe_ingredients,단위/규격 표기 확인 필요,무순 5
+761,recipe_ingredients,단위/규격 표기 확인 필요,김 0.5
+761,recipe_ingredients,단위/규격 표기 확인 필요,참기름 4
+761,recipe_ingredients,단위/규격 표기 확인 필요,통깨 1.5 양념장: 고추장 5
+761,recipe_ingredients,단위/규격 표기 확인 필요,설탕 1
+761,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙 3
+761,recipe_ingredients,단위/규격 표기 확인 필요,간 양파 3
+761,recipe_ingredients,단위/규격 표기 확인 필요,매실액 3
+762,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 키조개관자 60
+762,recipe_ingredients,단위/규격 표기 확인 필요,당근 10
+762,recipe_ingredients,단위/규격 표기 확인 필요,참나물 10
+762,recipe_ingredients,단위/규격 표기 확인 필요,애호박 10
+762,recipe_ingredients,단위/규격 표기 확인 필요,표고버섯 20
+762,recipe_ingredients,단위/규격 표기 확인 필요,느타리버섯 30
+762,recipe_ingredients,단위/규격 표기 확인 필요,팽이버섯 30
+762,recipe_ingredients,단위/규격 표기 확인 필요,"다시마 국물 200(물 300, 다시마 1, 대파 5) 소스: 간장 4.5"
+762,recipe_ingredients,단위/규격 표기 확인 필요,사과식초 2.5
+762,recipe_ingredients,단위/규격 표기 확인 필요,올리고당 3.5
+763,recipe_ingredients,단위/규격 표기 확인 필요,가자미 50
+763,recipe_ingredients,단위/규격 표기 확인 필요,모시조개 15
+763,recipe_ingredients,단위/규격 표기 확인 필요,쑥 20
+763,recipe_ingredients,단위/규격 표기 확인 필요,물 200
+763,recipe_ingredients,단위/규격 표기 확인 필요,된장 9
+763,recipe_ingredients,단위/규격 표기 확인 필요,대파 4
+763,recipe_ingredients,단위/규격 표기 확인 필요,들깨가루 6
+764,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 쇠고기등심 60
+764,recipe_ingredients,단위/규격 표기 확인 필요,달래 5
+764,recipe_ingredients,단위/규격 표기 확인 필요,올리브유 5 양념장: 간장 4
+764,recipe_ingredients,단위/규격 표기 확인 필요,설탕 3
+764,recipe_ingredients,단위/규격 표기 확인 필요,다진 양파 15
+764,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 2
+764,recipe_ingredients,단위/규격 표기 확인 필요,후추 0.01
+766,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 밀가루 50
+766,recipe_ingredients,단위/규격 표기 확인 필요,물 25
+766,recipe_ingredients,단위/규격 표기 확인 필요,바지락 100(바지락살 50)
+766,recipe_ingredients,단위/규격 표기 확인 필요,양파 20
+766,recipe_ingredients,단위/규격 표기 확인 필요,마늘 5
+766,recipe_ingredients,단위/규격 표기 확인 필요,청양고추 5
+766,recipe_ingredients,단위/규격 표기 확인 필요,실파 5
+766,recipe_ingredients,단위/규격 표기 확인 필요,콩기름 4
+766,recipe_ingredients,단위/규격 표기 확인 필요,맛술 5
+766,recipe_ingredients,단위/규격 표기 확인 필요,참기름 2 양념장: 물 25
+766,recipe_ingredients,단위/규격 표기 확인 필요,굴소스 1.5
+766,recipe_ingredients,단위/규격 표기 확인 필요,간장 1
+766,recipe_ingredients,단위/규격 표기 확인 필요,매실액 1.5
+766,recipe_ingredients,단위/규격 표기 확인 필요,피쉬소스 1
+767,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 민들레 15
+767,recipe_ingredients,단위/규격 표기 확인 필요,양파 10 양념: 고춧가루 1.25
+767,recipe_ingredients,단위/규격 표기 확인 필요,깨소금 1
+767,recipe_ingredients,단위/규격 표기 확인 필요,소금 0.25
+767,recipe_ingredients,단위/규격 표기 확인 필요,다진 파 1.25
+767,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘 0.5
+767,recipe_ingredients,단위/규격 표기 확인 필요,매실액 4.5
+769,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 토마토 70
+769,recipe_ingredients,단위/규격 표기 확인 필요,영양부추 5
+769,recipe_ingredients,단위/규격 표기 확인 필요,적양파 8 양념: 까나리액젓 2.5
+769,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루 0.6
+769,recipe_ingredients,단위/규격 표기 확인 필요,소금 0.5
+769,recipe_ingredients,단위/규격 표기 확인 필요,통깨 1
+769,recipe_ingredients,단위/규격 표기 확인 필요,설탕 2
+770,recipe_ingredients,단위/규격 표기 확인 필요,주재료: 풋마늘 20
+770,recipe_ingredients,단위/규격 표기 확인 필요,물 200
+770,recipe_ingredients,단위/규격 표기 확인 필요,건오징어 5 양념: 밀가루 1.25
+770,recipe_ingredients,단위/규격 표기 확인 필요,물 20
+770,recipe_ingredients,단위/규격 표기 확인 필요,소금 0.25
+770,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루 0.6
+770,recipe_ingredients,단위/규격 표기 확인 필요,새우젓 0.75
+770,recipe_ingredients,단위/규격 표기 확인 필요,설탕 1
+770,recipe_ingredients,단위/규격 표기 확인 필요,통깨 0.5
+770,recipe_ingredients,단위/규격 표기 확인 필요,생강즙 0.25
+771,recipe_ingredients,단위/규격 표기 확인 필요,절편 35
+771,recipe_ingredients,단위/규격 표기 확인 필요,거피녹두 12.5
+771,recipe_ingredients,단위/규격 표기 확인 필요,물 200
+771,recipe_ingredients,단위/규격 표기 확인 필요,다진 호두 2
+771,recipe_ingredients,단위/규격 표기 확인 필요,진달래꽃 2.5
+771,recipe_ingredients,단위/규격 표기 확인 필요,설탕 2
+771,recipe_ingredients,단위/규격 표기 확인 필요,소금 0.2
+1036,recipe_ingredients,괄호 밖 복수 수량 확인 필요,튀김기름 5g [고등어 밑 양념]생강즙 1g
+1042,recipe_ingredients,재료명 분리 확인 필요,빵가루 4g[크루퉁]파슬리다진것 2g
+1046,recipe_ingredients,재료명 분리 확인 필요,타바스코 1g[카레오일]올리브오일 1g
+774,recipe_ingredients,재료명 분리 확인 필요,재료 1인분 봄동 10g
+774,recipe_ingredients,괄호 밖 복수 수량 확인 필요,참기름 3g 두릎 8g
+774,recipe_ingredients,괄호 밖 복수 수량 확인 필요,미나리 3g 주먹밥 데친꼬막살 12g
+774,recipe_ingredients,괄호 밖 복수 수량 확인 필요,참깨 3g 두부강된장 참기름 10g
+777,recipe_ingredients,재료명 분리 확인 필요,마늘 15(3개)
+784,recipe_ingredients,괄호 밖 복수 수량 확인 필요,소금 0.2g [소스소개] 간장 2g
+785,recipe_ingredients,괄호 밖 복수 수량 확인 필요,버터 2.1g[라비올리 반죽] 중력분 35g
+788,recipe_ingredients,단위/규격 표기 확인 필요,타임다진것 0.5
+799,recipe_ingredients,재료명 분리 확인 필요,.
+799,recipe_ingredients,분리된 재료 행 없음,.
+812,recipe_ingredients,단위/규격 표기 확인 필요,식용유 0.7
+820,recipe_ingredients,재료명 분리 확인 필요,두부1.2cm 90g
+821,recipe_ingredients,괄호 밖 복수 수량 확인 필요,식초 2g. 소금 1g
+831,recipe_ingredients,재료 원문 없음,
+3227,recipe_ingredients,단위/규격 표기 확인 필요,고추장(½Ts)
+3227,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루(½Ts)
+3227,recipe_ingredients,단위/규격 표기 확인 필요,꿀(1Ts)
+3233,recipe_ingredients,단위/규격 표기 확인 필요,청경채(1단)
+3286,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(3Ts)
+3286,recipe_ingredients,단위/규격 표기 확인 필요,버터(3Ts)
+3289,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(1Ts)
+3289,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1ts)
+3289,recipe_ingredients,단위/규격 표기 확인 필요,강황가루(2Ts)
+3289,recipe_ingredients,단위/규격 표기 확인 필요,식초(1ts)
+3289,recipe_ingredients,단위/규격 표기 확인 필요,파슬리가루(1ts)
+3097,recipe_ingredients,단위/규격 표기 확인 필요,물 30m
+3292,recipe_ingredients,재료명 분리 확인 필요,"다시마(5×5cm, 2장)"
+3294,recipe_ingredients,단위/규격 표기 확인 필요,고춧가루(3Ts)
+3294,recipe_ingredients,단위/규격 표기 확인 필요,물(3Ts)
+3294,recipe_ingredients,단위/규격 표기 확인 필요,현미식초(1.5Ts)
+3294,recipe_ingredients,단위/규격 표기 확인 필요,저염 간장(1.5Ts)
+3294,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(0.5Ts)
+3294,recipe_ingredients,단위/규격 표기 확인 필요,참기름(1.5Ts)
+3294,recipe_ingredients,단위/규격 표기 확인 필요,참깨(0.3Ts)
+3295,recipe_ingredients,단위/규격 표기 확인 필요,아보카도유(1Ts)
+3297,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(1Ts)
+3297,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(1Ts)
+3297,recipe_ingredients,단위/규격 표기 확인 필요,레몬즙(1Ts)
+3297,recipe_ingredients,단위/규격 표기 확인 필요,올리브유(3.5Ts)
+3297,recipe_ingredients,단위/규격 표기 확인 필요,체더치즈(2.5Ts)
+3298,recipe_ingredients,단위/규격 표기 확인 필요,후춧가루(0.3Ts)
+3298,recipe_ingredients,단위/규격 표기 확인 필요,다진 마늘(0.3Ts)
+3298,recipe_ingredients,단위/규격 표기 확인 필요,고추장(0.3Ts)

@@ -1,0 +1,27 @@
+{
+  "applied_at": "2026-12-08T16:21:51.704558+09:00",
+  "table": "public.fridge_ingredients",
+  "operation": "drop_and_recreate",
+  "rows_before": 0,
+  "rows_after": 0,
+  "notes_column": [
+    "text",
+    "YES"
+  ],
+  "notes_constraint": "CHECK ((char_length(notes) <= 500))",
+  "restored_triggers": [
+    "aimeal_fridge_ingredients_changed",
+    "aimeal_updated_at"
+  ],
+  "rls_enabled": true,
+  "recipes_before": 1156,
+  "recipes_after": 1156,
+  "validation": {
+    "korean_notes_saved": true,
+    "500_characters_allowed": true,
+    "notes_only_does_not_invalidate_embedding": true,
+    "501_characters_rejected": true,
+    "null_allowed": true
+  },
+  "test_rows_committed": 0
+}

@@ -1,0 +1,23 @@
+{
+  "finished_at": "2026-12-09T15:24:23.990809+09:00",
+  "recreated_tables": [
+    "fridge_ingredients",
+    "fridge_ingredients_notes"
+  ],
+  "deleted_record_counts": {
+    "fridge_ingredients": 1,
+    "fridge_ingredients_notes": 0
+  },
+  "backup_file": "/Users/imijeong/Downloads/AIO_project/AIO_project2/database/results/fridge_inventory_before_20261209_152419.json",
+  "preserved_counts": {
+    "profiles": 2,
+    "fridges": 1,
+    "fridge_members": 1,
+    "recipes": 1156,
+    "recipe_ingredients": 13122,
+    "recipe_steps": 6717,
+    "recipe_embeddings": 1156
+  },
+  "receipt_links_cleared": 0,
+  "committed": true
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>레시피 추천 · aimeal</title>
+  <script src="/aimeal/shared/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/api/recipes/page/recipes.css?v=recommendation-layout-8">
+  <link rel="stylesheet" href="/aimeal/shared/app-shell.css?v=9">
+  <link rel="stylesheet" href="/aimeal/shared/notifications.css?v=2">
+  <link rel="stylesheet" href="/aimeal/shared/unified-chat-launcher.css?v=1">
+  <script src="/aimeal/shared/menu.js?v=4" defer></script>
+  <script src="/aimeal/shared/app-shell.js?v=9" defer></script>
+  <script src="/aimeal/shared/notifications.js?v=1" defer></script>
+  <script src="/aimeal/shared/standalone-notifications.js?v=5" defer></script>
+  <script src="/aimeal/shared/unified-chat-launcher.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="aimeal-header" data-app-header="recipe"></header>
+  <main id="main" class="page app-view recipe-search-page">
+    <h1 class="aimeal-page-title" data-title-icon="recipes">레시피 추천</h1>
+    <section class="search-panel" aria-label="재료로 레시피 찾기">
+      <div class="search-top"><span class="small-label">나의 요리 도우미</span><span class="quiet">텍스트도, 목소리도 좋아요</span></div>
+      <form id="search-form">
+        <label class="sr-only" for="request">냉장고 레시피 추천 요청</label>
+        <textarea id="request" maxlength="1500" rows="2" placeholder="내 냉장고 재료로 레시피 추천해줘."></textarea>
+        <div class="search-bottom">
+          <button id="mic" type="button" class="voice-button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg>
+            <span id="mic-label">음성으로 말하기</span>
+          </button>
+          <button id="submit" type="submit" class="primary">✧ 레시피 찾기</button>
+        </div>
+      </form>
+      <p id="voice-status" class="voice-status" role="status" hidden></p>
+      <div id="feedback" class="feedback" role="status" hidden></div>
+    </section>
+    <div class="suggestions" aria-label="추천 검색어">
+      <span>이렇게 물어보세요</span>
+      <button type="button" data-query="내 냉장고 재료로 레시피 추천해줘.">냉장고 재료로 추천</button>
+    </div>
+    <section class="fridge-banner">
+      <div class="fridge-icon" aria-hidden="true">▤</div>
+      <div class="fridge-copy"><h2>내 냉장고에는 뭐가 있더라?</h2><p>저장해 둔 냉장고 재료로 바로 찾아보세요.</p></div>
+      <button type="button" id="fridge-button" class="secondary">내 냉장고로 추천</button>
+    </section>
+    <p id="fridge-context" class="context-note" role="status"></p>
+    <p id="login-prompt" class="context-note" hidden><a id="recipe-login" class="back-link" href="/api/profile/screen">로그인·회원가입 후 내 냉장고로 추천받기</a></p>
+    <section class="results" aria-labelledby="results-title" id="results" hidden>
+      <div class="results-head"><div><p class="eyebrow" id="result-label">당신의 재료로 찾은</p><h2 id="results-title">오늘의 추천 레시피</h2></div><span id="result-count" class="quiet"></span></div>
+      <p id="search-summary" class="search-summary"></p>
+      <p id="unrecognized-inputs" class="context-note" role="status" hidden></p>
+      <p class="results-guide">마음에 드는 요리 카드를 누르면 재료와 조리법이 있는 상세 페이지로 이동해요.</p>
+      <div id="recipe-grid" class="recipe-grid"></div>
+      <p class="result-notice" id="result-notice"></p>
+    </section>
+  </main>
+  <dialog id="fridge-dialog" aria-labelledby="fridge-title">
+    <div class="dialog-head"><h2 id="fridge-title">어느 냉장고로 요리할까요?</h2><button id="close-dialog" type="button" class="plain">닫기 ×</button></div>
+    <p class="quiet">내가 참여한 냉장고의 현재 보유 재료로 추천해요.</p><div id="fridge-list"></div>
+  </dialog>
+  <script type="module" src="/api/recipes/page/recommendations.js?v=current-inventory-3"></script>
+</body>
+</html>

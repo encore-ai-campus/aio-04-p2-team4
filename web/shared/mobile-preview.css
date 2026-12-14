@@ -1,0 +1,15 @@
+@font-face { font-family: Pretendard; src: url('../assets/PretendardVariable.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f3ef; color: #26221f; font-family: Pretendard, 'Malgun Gothic', sans-serif; }
+.preview-toolbar { min-height: 94px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding: 16px 28px; background: #fff; border-bottom: 1px solid #e5ded7; }
+h1 { margin: 0 0 5px; font-size: 19px; }
+p { margin: 0; color: #766b63; font-size: 13px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+nav button, nav a { display: inline-flex; align-items: center; min-height: 38px; padding: 8px 13px; border: 1px solid #d6c7bc; border-radius: 8px; background: #fff; color: #26221f; text-decoration: none; font: inherit; font-size: 13px; cursor: pointer; }
+nav button:hover, nav a:hover { background: #fff0e7; }
+nav :focus-visible { outline: 3px solid #c3470e; outline-offset: 3px; }
+main { display: grid; justify-items: center; padding: 18px 16px; }
+#phone-space { width: 414px; height: 868px; }
+#phone { width: 414px; height: 868px; padding: 12px; background: #26221f; border-radius: 36px; box-shadow: 0 12px 40px rgb(38 34 31 / 16%); transform-origin: top left; }
+#mobile-app { display: block; width: 390px; height: 844px; border: 0; border-radius: 24px; background: #fff; }
+@media (max-width: 600px) { .preview-toolbar { padding: 12px 16px; } h1 { font-size: 17px; } }

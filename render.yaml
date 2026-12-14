@@ -1,0 +1,30 @@
+# Render 배포 설정 (Blueprint). Render 대시보드 > New > Blueprint 에서 이 저장소를 고르면 아래대로 만들어집니다.
+# 비밀 값(sync: false)은 배포할 때 Render 화면에서 직접 입력합니다. 이 파일에 키를 적지 마세요.
+services:
+  - type: web
+    name: aimeal
+    runtime: python
+    plan: free
+    region: singapore          # Supabase DB(ap-southeast-1, 싱가포르)와 가까운 지역
+    branch: main
+    buildCommand: pip install -r requirements-render.txt
+    # --proxy-headers: Render 앞단의 HTTPS 정보를 그대로 받아 로그인 쿠키가 안전하게(secure) 설정되게 함
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /health
+    envVars:
+      - key: AIMEAL_SECURE_COOKIE
+        value: "1"
+      - key: RECEIPT_RECOGNIZER
+        value: "none"
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_LLM_MODEL
+        value: gpt-4.1-mini
+      - key: OPENAI_EMBEDDING_MODEL
+        value: text-embedding-3-small

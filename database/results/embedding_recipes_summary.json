@@ -1,0 +1,22 @@
+{
+  "finished_at": "2026-12-08T20:19:19.246607+09:00",
+  "target": "recipes",
+  "model": "text-embedding-3-small",
+  "dimensions": 384,
+  "input_version": "recipes_ingredients_raw_v1",
+  "candidates": 0,
+  "saved": 0,
+  "stale_results_discarded": 0,
+  "blocked_input_count": 4,
+  "blocked_recipe_ids": [
+    "6521264f-1cd1-5fc0-90bb-d27484af8739",
+    "88f8b834-9df8-5b71-9842-1ee6173d40be",
+    "8b87d125-7bf2-5e5b-832a-6436cd29201e",
+    "f24d5e87-1a66-5dcc-bb60-3a518a1e99d5"
+  ],
+  "failed": 0,
+  "submitted_input_count": 0,
+  "unique_submitted_count": 0,
+  "duplicate_submitted_inputs": 0,
+  "errors": []
+}

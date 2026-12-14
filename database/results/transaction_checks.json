@@ -1,0 +1,13 @@
+{
+  "all_passed": true,
+  "checks": {
+    "fridge_add_marks_pending": true,
+    "quantity_change_does_not_invalidate": true,
+    "last_ingredient_removed_marks_empty": true,
+    "like_marks_pending": true,
+    "last_like_removed_marks_empty": true,
+    "dislike_to_exclude_no_embedding_change": true,
+    "stale_version_update_discarded": true
+  },
+  "test_rows_committed": 0
+}

@@ -1,0 +1,12 @@
+{
+  "collected_at": "2026-12-08T15:45:45.357728+09:00",
+  "api_total": 1156,
+  "api_received": 1156,
+  "saved_recipes": 1156,
+  "saved_ingredient_rows": 12943,
+  "saved_step_rows": 6717,
+  "inactive_ingredient_rows": 76,
+  "review_items": 511,
+  "recipes_requiring_review": 144,
+  "storage_failures": 0
+}
